@@ -186,8 +186,40 @@ public class QqController : ControllerBase
         return Json(new { saved = true, configFile = rt.Settings.FilePath });
     }
 
-    [HttpPost("gateway/restart")]
-    public async Task<IActionResult> RestartGateway()
+    public class SaveServerRequest
+    {
+        public ServerSection? Server { get; set; }
+    }
+
+    /// <summary>只保存一台服务器/群频道的配置，不动 QQ 连接、不需要翻到最上面</summary>
+    [HttpPost("config/server")]
+    public IActionResult SaveServer([FromBody] SaveServerRequest req)
+    {
+        var rt = Rt;
+        if (rt == null) return Fail("插件还没加载完");
+        if (req?.Server == null) return Fail("没有收到服务器配置");
+        var s = req.Server;
+        if (s.InstanceId <= 0) return Fail("先选一个实例再保存");
+
+        var cfg = rt.Settings.Current;
+        var idx = cfg.Servers.FindIndex(x => x.InstanceId == s.InstanceId);
+        if (idx < 0) cfg.Servers.Add(s);
+        else cfg.Servers[idx] = s;
+
+        // 一个群/频道只接一台服
+        foreach (var other in cfg.Servers)
+        {
+            if (other.InstanceId == s.InstanceId) continue;
+            if (!string.IsNullOrWhiteSpace(s.GroupOpenId) && other.GroupOpenId == s.GroupOpenId) other.GroupOpenId = "";
+            if (!string.IsNullOrWhiteSpace(s.ChannelId) && other.ChannelId == s.ChannelId) other.ChannelId = "";
+        }
+
+        rt.Settings.Save(cfg);
+        rt.Log("info", $"服务器「{(string.IsNullOrWhiteSpace(s.Name) ? "#" + s.InstanceId : s.Name)}」的配置已保存（QQ 连接没动）");
+        return Json(new { saved = true, instanceId = s.InstanceId });
+    }
+
+    [HttpPost("gateway/restart")]    public async Task<IActionResult> RestartGateway()
     {
         await RestartGatewayAsync();
         return Json(new { status = Rt?.Gateway?.Status ?? "off" });

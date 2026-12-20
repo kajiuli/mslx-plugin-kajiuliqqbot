@@ -27,6 +27,7 @@ type Config = {
 const loading = ref(true);
 const loadError = ref('');
 const saving = ref(false);
+const savingSrv = ref('');
 const busy = ref('');
 const status = ref<any>({ qq: {}, stats: {}, servers: [] });
 const cfg = ref<Config | null>(null);
@@ -175,8 +176,29 @@ async function save() {
   }
 }
 
-async function reloadFromPanel() {
-  busy.value = 'reload';
+async function saveServer(s: ServerCfg) {
+  if (!s.instanceId) {
+    MessagePlugin.warning('先在上面选一个实例');
+    return;
+  }
+  const key = `${s.instanceId}`;
+  if (savingSrv.value === key) return;
+  savingSrv.value = key;
+  try {
+    await api('/config/server', {
+      method: 'POST',
+      body: JSON.stringify({ server: JSON.parse(JSON.stringify(s)) }),
+    });
+    MessagePlugin.success(`「${s.name || '#' + s.instanceId}」已保存`);
+    setTimeout(refreshStatus, 600);
+  } catch (e: any) {
+    MessagePlugin.error('保存失败：' + e.message);
+  } finally {
+    savingSrv.value = '';
+  }
+}
+
+async function reloadFromPanel() {  busy.value = 'reload';
   try {
     const data = await api('/config/reload', { method: 'POST' });
     cfg.value = data.config;
@@ -441,6 +463,9 @@ onUnmounted(() => {
             {{ status.servers?.find((x: any) => x.instanceId === s.instanceId)?.running ? '运行中' : '未运行' }}
           </span>
           <button class="link-btn danger ml-auto" @click="removeServer(i)">移除</button>
+          <button class="mini mini-save" :disabled="savingSrv === `${s.instanceId}`" @click="saveServer(s)">
+            {{ savingSrv === `${s.instanceId}` ? '保存中…' : '保存这台' }}
+          </button>
         </div>
 
         <div class="grid-2 mt-3">
@@ -786,6 +811,16 @@ onUnmounted(() => {
   white-space: nowrap;
 }
 .mini:hover { color: var(--qq-primary); border-color: var(--qq-primary); background: var(--qq-soft); }
+
+.mini-save {
+  border: 1px solid var(--qq-primary);
+  background: var(--qq-primary);
+  color: #fff;
+  padding: 4px 12px;
+  font-size: 12px;
+}
+.mini-save:hover { background: var(--qq-primary-dark, #1F5CB8); border-color: var(--qq-primary-dark, #1F5CB8); color: #fff; }
+.mini-save:disabled { opacity: .6; cursor: default; }
 
 .link-btn { border: none; background: none; font-size: 12px; color: var(--qq-primary); cursor: pointer; font-family: inherit; }
 .link-btn.danger { color: var(--qq-err); }
