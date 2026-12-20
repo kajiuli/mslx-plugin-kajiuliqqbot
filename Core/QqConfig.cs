@@ -92,8 +92,15 @@ public class QqSection
 /// <summary>通行证（外置登录）查询，绑定前确认这名字注册过</summary>
 public class AuthSection
 {
+    /// <summary>统一通行证（mc-user）的站点 ID，填这一个就够，两个地址由它推出来</summary>
+    public string SiteId { get; set; } = "";
+    /// <summary>查询根地址（自动生成，也可单独改）</summary>
     public string ApiRoot { get; set; } = "";
+    /// <summary>注册页面地址（自动生成）</summary>
     public string RegisterUrl { get; set; } = "";
+
+    public const string AuthPrefix = "https://auth.mc-user.com:233/";
+    public const string LoginPrefix = "https://login.mc-user.com:233/";
 }
 
 public class BotConfig
@@ -261,6 +268,26 @@ public class SettingsStore
         cfg.Qq.Roles ??= new Dictionary<string, string>();
         cfg.Qq.PlanNames ??= new Dictionary<string, string>();
         cfg.Qq.Auth ??= new AuthSection();
+        // 只填站点 ID 时，自动拼出查询与注册地址（前缀固定，ID 那段不能少）
+        var site = (cfg.Qq.Auth.SiteId ?? "").Trim().Trim('/');
+        if (site.Length == 0)
+        {
+            // 老配置只填了完整地址：把 ID 反解出来，之后就能只改 ID
+            var root = (cfg.Qq.Auth.ApiRoot ?? "").Trim().TrimEnd('/');
+            var marker = "mc-user.com:233/";
+            var at = root.IndexOf(marker, StringComparison.OrdinalIgnoreCase);
+            if (at >= 0)
+            {
+                var tail = root[(at + marker.Length)..].Split('/')[0];
+                if (tail.Length > 0) site = tail;
+            }
+        }
+        cfg.Qq.Auth.SiteId = site;
+        if (site.Length > 0)
+        {
+            cfg.Qq.Auth.ApiRoot = AuthSection.AuthPrefix + site;
+            cfg.Qq.Auth.RegisterUrl = AuthSection.LoginPrefix + site + "/register";
+        }
         cfg.Servers ??= new List<ServerSection>();
         cfg.Qq.AppId = (cfg.Qq.AppId ?? "").Trim();
         cfg.Qq.AppSecret = (cfg.Qq.AppSecret ?? "").Trim();

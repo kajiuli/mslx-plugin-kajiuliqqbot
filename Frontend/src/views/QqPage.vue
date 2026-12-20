@@ -75,6 +75,12 @@ const liveServer = computed(() => {
   const list = status.value?.servers || [];
   return list[current.value] || { players: 0, playerList: [], running: false, name: '', instanceId: 0 };
 });
+const authPreview = computed(() => {
+  const id = (cfg.value?.qq?.auth?.siteId || '').trim().replace(/^\/+|\/+$/g, '');
+  if (!id) return '填上站点 ID 就会自动拼出查询与注册地址';
+  return `查询 https://auth.mc-user.com:233/${id} · 注册 https://login.mc-user.com:233/${id}/register`;
+});
+
 const curSrv = computed<ServerCfg | null>(() => cfg.value?.servers?.[current.value] || null);
 
 function newEvents(): ServerEvents {
@@ -138,6 +144,7 @@ async function loadAll() {
     ownerText.value = (cf.config.qq.ownerOpenIds || []).join('\n');
     if (!cfg.value!.servers) cfg.value!.servers = [];
     cfg.value!.qq.customCommands = cfg.value!.qq.customCommands || [];
+    cfg.value!.qq.auth = cfg.value!.qq.auth || { siteId: '', apiRoot: '', registerUrl: '' };
     cfg.value!.servers.forEach((s) => {
       if (!s.events) s.events = newEvents();
       if (!s.broadcast) s.broadcast = newBroadcast();
@@ -178,10 +185,6 @@ async function loadBindings() {
   } catch { }
 }
 
-function headStyle(openId: string) {
-  const url = avatars.value[openId];
-  return url ? { backgroundImage: `url("${url}")` } : {};
-}
 async function refresh() {
   try { status.value = await api('/status'); } catch { }
   await Promise.all([loadLogs(), loadRecent()]);
@@ -682,8 +685,8 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
           <label><span>AppSecret（留空表示不改）</span><input v-model="secretInput" type="password" placeholder="不改就留空" /></label>
           <label class="span-2"><span>服主 openid（一行一个，留空不锁权限）</span><textarea v-model="ownerText" rows="3"></textarea></label>
           <label><span>事件订阅位（Intents）</span><input type="number" v-model.number="cfg!.qq.intents" /></label>
-          <label><span>通行证 API 根地址（含站点 ID，别截断）</span><input v-model="cfg!.qq.auth.apiRoot" placeholder="https://auth.mc-user.com:233/d20f1ab9de1a11f09215e04acd26563f" /></label>
-          <label><span>注册地址</span><input v-model="cfg!.qq.auth.registerUrl" placeholder="https://login.mc-user.com:233/d20f1ab9de1a11f09215e04acd26563f/register" /></label>
+          <label><span>通行证站点 ID（只填这一段）</span><input v-model="cfg!.qq.auth.siteId" placeholder="d20f1ab9de1a11f09215e04acd26563f" /></label>
+          <label class="span-2"><span>自动生成的两个地址（只读）</span><input :value="authPreview" disabled /></label>
         </div>
         <div class="action-row">
           <span class="muted-line">回复与权限</span>
@@ -726,8 +729,9 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
       </div>
       <div class="code-grid">
         <article v-for="b in bindings" :key="b.openId" class="code-card design-card">
-          <div class="code-icon head" :style="headStyle(b.openId)">
-            {{ avatars[b.openId] ? '' : (b.mc || '?').slice(0, 1).toUpperCase() }}
+          <div class="code-icon head">
+            <img v-if="avatars[b.openId]" class="skin-face" :src="avatars[b.openId]" alt="" />
+            <span v-else>{{ (b.mc || '?').slice(0, 1).toUpperCase() }}</span>
           </div>
           <div>
             <div class="code-name"><strong>{{ b.mc || '未绑定' }}</strong><span class="enabled">{{ b.qqName || 'QQ 用户' }}</span></div>
@@ -770,12 +774,14 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
 .qq-state { font-size: 18px !important; }
 .qq-state.ok { color: #22a06b; }
 .player-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
-/* 玩家头像：皮肤贴图 64x64，脸部在 (8,8) 的 8x8 区域 */
+/* 玩家头像：皮肤贴图 64x64，脸部在 (8,8) 的 8x8 区域，放大 8 倍再平移把脸抠出来 */
 .code-icon.head {
-  width: 40px; height: 40px; padding: 0; overflow: hidden;
-  background-color: var(--brand-light); background-repeat: no-repeat;
-  background-size: 320px 320px; background-position: -40px -40px;
-  image-rendering: pixelated; font-size: 15px; line-height: 40px;
+  position: relative; display: block; width: 40px; height: 40px; padding: 0;
+  overflow: hidden; border-radius: 10px; background: var(--brand-light); line-height: 40px;
+}
+.code-icon.head .skin-face {
+  position: absolute; top: 0; left: 0; width: 40px; height: 40px;
+  image-rendering: pixelated; transform: translate(-40px, -40px) scale(8); transform-origin: 0 0;
 }
 .chip {
   padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px;

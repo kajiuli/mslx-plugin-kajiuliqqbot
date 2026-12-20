@@ -7,7 +7,7 @@ import './style.css';
 // 并且 hidden=true，免得宿主侧边栏再单独占一行。
 export const pluginConfig = {
     name: 'mslx-plugin-kajiuli-qqbot',
-    version: '1.7.3',
+    version: '1.7.4',
 
     routes: [
         {
