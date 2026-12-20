@@ -7,7 +7,7 @@ import './style.css';
 // 并且 hidden=true，免得宿主侧边栏再单独占一行。
 export const pluginConfig = {
     name: 'mslx-plugin-kajiuli-qqbot',
-    version: '1.6.2',
+    version: '1.6.3',
 
     routes: [
         {
@@ -17,11 +17,12 @@ export const pluginConfig = {
             meta: { title: 'QQ 机器人', icon: 'chat', roleCode: ['admin', 'user'], hidden: true },
             children: [
                 {
-                    // 真正渲染的页面：占位子路由，不给 title，菜单插件就不会重复收一条
+                    // 真正渲染的页面。菜单插件（mslx-plugin-kajiulimenu）只会收「有 meta.title 的叶子页」，
+                    // 而且是跳过 HOST_LAYOUT 外壳往 children 里找，所以标题必须写在这一层。
                     path: '',
                     name: 'PluginQqBotPage',
                     component: QqPage,
-                    meta: { hidden: true, roleCode: ['admin', 'user'] },
+                    meta: { title: 'QQ 机器人', icon: 'chat', roleCode: ['admin', 'user'], hidden: true },
                 },
             ],
         },

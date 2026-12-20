@@ -15,10 +15,10 @@ function Ve() {
   return W || (W = 1, $ = mslxRequest), $;
 }
 var Ne = Ve();
-const ge = /* @__PURE__ */ me(Ne), S = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq", X = 1 << 25, H = 1 << 30, Y = 4096, Ee = /* @__PURE__ */ e.defineComponent({
+const ge = /* @__PURE__ */ me(Ne), S = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq", X = 1 << 25, H = 1 << 30, Y = 4096, he = /* @__PURE__ */ e.defineComponent({
   __name: "QqPage",
   setup(m) {
-    const y = e.ref(!0), u = e.ref(""), v = e.ref(!1), p = e.ref(""), d = e.ref(""), c = e.ref({ qq: {}, stats: {}, servers: [] }), o = e.ref(null), b = e.ref([]), x = e.ref([]), E = e.ref([]), h = e.ref(""), k = e.ref(""), T = e.ref(""), D = e.ref(0), q = e.ref(null);
+    const y = e.ref(!0), u = e.ref(""), v = e.ref(!1), p = e.ref(""), d = e.ref(""), c = e.ref({ qq: {}, stats: {}, servers: [] }), o = e.ref(null), b = e.ref([]), x = e.ref([]), h = e.ref([]), E = e.ref(""), k = e.ref(""), T = e.ref(""), D = e.ref(0), q = e.ref(null);
     let B = null;
     const F = e.computed(() => c.value?.qq?.status === "online"), Q = e.computed(() => {
       const l = c.value?.qq?.status;
@@ -89,7 +89,7 @@ const ge = /* @__PURE__ */ me(Ne), S = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq
     async function L() {
       try {
         const l = await i("/logs?count=200&after=" + D.value);
-        l && l.length && (E.value = E.value.concat(l).slice(-200), D.value = l[l.length - 1].seq);
+        l && l.length && (h.value = h.value.concat(l).slice(-200), D.value = l[l.length - 1].seq);
       } catch {
       }
     }
@@ -107,10 +107,10 @@ const ge = /* @__PURE__ */ me(Ne), S = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq
             method: "POST",
             body: JSON.stringify({
               config: o.value,
-              appSecret: h.value || void 0,
+              appSecret: E.value || void 0,
               restartGateway: !0
             })
-          }), h.value = "", r.MessagePlugin.success("已保存，正在按新配置连接"), setTimeout(V, 1500);
+          }), E.value = "", r.MessagePlugin.success("已保存，正在按新配置连接"), setTimeout(V, 1500);
         } catch (l) {
           r.MessagePlugin.error(l.message);
         } finally {
@@ -143,7 +143,7 @@ const ge = /* @__PURE__ */ me(Ne), S = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq
       try {
         const l = await i("/config/reload", { method: "POST" });
         o.value = l.config, k.value = (l.config.qq.ownerOpenIds || []).join(`
-`), h.value = "", r.MessagePlugin.success(l.source === "panel" ? "已读取 MSLX 插件配置并重连" : "面板里还没有配置，读的是数据目录里的副本"), setTimeout(V, 1200);
+`), E.value = "", r.MessagePlugin.success(l.source === "panel" ? "已读取 MSLX 插件配置并重连" : "面板里还没有配置，读的是数据目录里的副本"), setTimeout(V, 1200);
       } catch (l) {
         r.MessagePlugin.error(l.message);
       } finally {
@@ -353,11 +353,11 @@ const ge = /* @__PURE__ */ me(Ne), S = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq
             e.createElementVNode("label", { class: "field" }, [
               e.createElementVNode("span", null, "AppSecret"),
               e.withDirectives(e.createElementVNode("input", {
-                "onUpdate:modelValue": n[1] || (n[1] = (t) => h.value = t),
+                "onUpdate:modelValue": n[1] || (n[1] = (t) => E.value = t),
                 class: "input",
                 placeholder: o.value?.qq?.appSecret ? `已配置 ${o.value.qq.appSecret}` : "填机器人的 AppSecret"
               }, null, 8, ["placeholder"]), [
-                [e.vModelText, h.value]
+                [e.vModelText, E.value]
               ])
             ])
           ]),
@@ -759,16 +759,16 @@ const ge = /* @__PURE__ */ me(Ne), S = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq
             e.createElementVNode("button", {
               class: "btn-ghost ml-auto",
               onClick: n[9] || (n[9] = (t) => {
-                E.value = [], D.value = 0;
+                h.value = [], D.value = 0;
               })
             }, "清屏")
           ]),
           e.createElementVNode("div", { class: "log-box" }, [
-            E.value.length ? e.createCommentVNode("", !0) : (e.openBlock(), e.createElementBlock("div", {
+            h.value.length ? e.createCommentVNode("", !0) : (e.openBlock(), e.createElementBlock("div", {
               key: 0,
               class: "log-empty"
             }, "暂无日志")),
-            (e.openBlock(!0), e.createElementBlock(e.Fragment, null, e.renderList(E.value, (t) => (e.openBlock(), e.createElementBlock("div", {
+            (e.openBlock(!0), e.createElementBlock(e.Fragment, null, e.renderList(h.value, (t) => (e.openBlock(), e.createElementBlock("div", {
               key: t.seq,
               class: e.normalizeClass(["log-line", "lv-" + t.level])
             }, [
@@ -781,14 +781,14 @@ const ge = /* @__PURE__ */ me(Ne), S = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq
       e.createElementVNode("div", { class: "foot" }, "数据保存在 " + e.toDisplayString(c.value.dataPath || "插件数据目录"), 1)
     ]));
   }
-}), he = (m, y) => {
+}), Ee = (m, y) => {
   const u = m.__vccOpts || m;
   for (const [v, p] of y)
     u[v] = p;
   return u;
-}, ke = /* @__PURE__ */ he(Ee, [["__scopeId", "data-v-06238b7b"]]), fe = {
+}, ke = /* @__PURE__ */ Ee(he, [["__scopeId", "data-v-06238b7b"]]), fe = {
   name: "mslx-plugin-kajiuli-qqbot",
-  version: "1.6.2",
+  version: "1.6.3",
   routes: [
     {
       path: "/plugin-qq-bot",
@@ -797,11 +797,12 @@ const ge = /* @__PURE__ */ me(Ne), S = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq
       meta: { title: "QQ 机器人", icon: "chat", roleCode: ["admin", "user"], hidden: !0 },
       children: [
         {
-          // 真正渲染的页面：占位子路由，不给 title，菜单插件就不会重复收一条
+          // 真正渲染的页面。菜单插件（mslx-plugin-kajiulimenu）只会收「有 meta.title 的叶子页」，
+          // 而且是跳过 HOST_LAYOUT 外壳往 children 里找，所以标题必须写在这一层。
           path: "",
           name: "PluginQqBotPage",
           component: ke,
-          meta: { hidden: !0, roleCode: ["admin", "user"] }
+          meta: { title: "QQ 机器人", icon: "chat", roleCode: ["admin", "user"], hidden: !0 }
         }
       ]
     }
