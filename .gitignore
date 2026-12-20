@@ -1,0 +1,12 @@
+# 构建产物
+bin/
+obj/
+dist-dll/
+*.user
+# 前端依赖
+Frontend/node_modules/
+Frontend/**/node_modules/
+package-lock.json
+# 系统
+.DS_Store
+Thumbs.db
