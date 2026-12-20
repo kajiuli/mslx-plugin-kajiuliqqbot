@@ -666,8 +666,8 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
           <label><span>AppSecret（留空表示不改）</span><input v-model="secretInput" type="password" placeholder="不改就留空" /></label>
           <label class="span-2"><span>服主 openid（一行一个，留空不锁权限）</span><textarea v-model="ownerText" rows="3"></textarea></label>
           <label><span>事件订阅位（Intents）</span><input type="number" v-model.number="cfg!.qq.intents" /></label>
-          <label><span>通行证查询地址</span><input v-model="cfg!.qq.auth.apiRoot" placeholder="https://skin.example.com/api" /></label>
-          <label><span>注册地址</span><input v-model="cfg!.qq.auth.registerUrl" placeholder="https://skin.example.com/register" /></label>
+          <label><span>通行证 API 根地址（含站点 ID，别截断）</span><input v-model="cfg!.qq.auth.apiRoot" placeholder="https://auth.mc-user.com:233/d20f1ab9de1a11f09215e04acd26563f" /></label>
+          <label><span>注册地址</span><input v-model="cfg!.qq.auth.registerUrl" placeholder="https://login.mc-user.com:233/d20f1ab9de1a11f09215e04acd26563f/register" /></label>
         </div>
         <div class="action-row">
           <span class="muted-line">回复与权限</span>
@@ -800,8 +800,66 @@ textarea {
 }
 .span-2 { grid-column: 1 / -1; }
 input[disabled] { opacity: .65; }
+/* ===== 手机端适配 ===== */
 @media (max-width: 760px) {
-  .check-grid { grid-template-columns: 1fr 1fr; }
+  .mslx-page.qq-page { padding: 10px 10px 26px; }
+  .metrics { grid-template-columns: 1fr 1fr; gap: 9px; }
+  .metrics article { padding: 13px 14px; }
+  .metrics strong { font-size: 21px; }
+  .qq-state { font-size: 15px !important; line-height: 1.4; }
+  .section-tabs { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .section-tabs button { flex: 0 0 auto; padding: 9px 13px; }
+
+  /* 左列表在手机上变成横向可滑动的一条 */
+  .workspace { grid-template-columns: 1fr; gap: 10px; }
+  .instance-rail { display: flex; flex-direction: row; gap: 7px; overflow-x: auto; padding: 9px; }
+  .rail-title { min-width: 120px; padding: 4px 6px; }
+  .instance-button { min-width: 178px; padding: 10px; }
+  .add-server { min-width: 132px; width: auto; margin-top: 0; align-self: center; }
+
+  .instance-head { padding: 15px 16px; gap: 10px; }
+  .head-line h2 { font-size: 18px; }
+  .instance-head p { max-width: 100%; font-size: 11px; }
+  .panel-tabs { overflow-x: auto; padding: 0; -webkit-overflow-scrolling: touch; }
+  .panel-tabs button { padding: 13px 12px; font-size: 13px; white-space: nowrap; }
+
+  .content-card, .files-section { padding: 15px; }
+  .single-panel { padding: 16px; }
+  .form-grid { grid-template-columns: 1fr; gap: 12px; margin-top: 14px; }
+  .check-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
   .custom-item { grid-template-columns: 1fr; }
+
+  /* 操作行：标签在上、按钮铺满两列，方便手指点 */
+  .action-row { flex-direction: column; align-items: stretch; gap: 9px; margin-top: 14px; }
+  .action-row > div { display: flex; flex-wrap: wrap; gap: 8px; }
+  .action-row > div .button { flex: 1 1 calc(50% - 8px); min-height: 42px; padding: 0 10px; }
+  .action-row > .button { width: 100%; min-height: 42px; }
+  .inline-check { margin: 0 10px 6px 0; min-height: 28px; }
+  .flat-input { width: 100%; flex: 1 1 100%; }
+  .add-server { width: 100%; }
+
+  .log-box { max-height: 210px; padding: 8px 10px; }
+  .log-time { flex-basis: 52px; font-size: 10px; }
+  .log-line { font-size: 11px; }
+  .chip { padding: 8px 12px; }
+  .recent-row { gap: 7px; }
+  .code-grid { grid-template-columns: 1fr; }
+  .code-card { grid-template-columns: 34px 1fr; row-gap: 8px; }
+  .code-card .code-actions { grid-column: 2; justify-self: start; }
+  .code-actions .danger-button { min-height: 34px; }
+  .guide-grid { grid-template-columns: 1fr; }
+  .source-card { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .source-card .button { width: 100%; }
+
+  /* 输入框 16px：手机上不会被强制放大 */
+  input, select, textarea, .flat-input { font-size: 16px; }
+  .form-grid input, .form-grid select { height: 42px; }
+  .button { min-height: 40px; }
+}
+
+@media (max-width: 420px) {
+  .metrics { grid-template-columns: 1fr 1fr; }
+  .check-grid { grid-template-columns: 1fr; }
+  .action-row > div .button { flex: 1 1 100%; }
 }
 </style>

@@ -10,7 +10,7 @@ public static class CmdText
         "机器人命令（中文）",
         "状态 — 所有服务器在线情况",
         "玩家 <服名> — 这台服当前在线玩家",
-        "绑定 <玩家名> — 把 QQ 账号绑到游戏名",
+        "绑定 <玩家名> — 给验证码，进服在公屏发一遍才算绑上（证明是本人）",
         "解绑 — 解除绑定",
         "我是谁 — 看自己的 openid 和绑定",
         "同步码 — 看这台服的同步码（在对应群/频道里发）",
@@ -351,13 +351,17 @@ public class Commands
                     await _reply(ctx, CmdText.NeedRegister(mc, _rt.Settings.Current.Qq.Auth.RegisterUrl));
                     return true;
                 }
-                _rt.Bindings.Bind(ctx.UserOpenId, ctx.DisplayName, mc, profile.id);
-                var online = Servers.Any(s => _hub.OnlinePlayers(s.InstanceId).Any(p => p.Equals(mc, StringComparison.OrdinalIgnoreCase)));
-                _rt.Log("info", $"绑定：{ctx.DisplayName}（{ctx.UserOpenId}）↔ {mc}");
-                if (prev != null && !prev.Mc.Equals(mc, StringComparison.OrdinalIgnoreCase))
-                    await _reply(ctx, CmdText.Switched(prev.Mc, mc));
-                else
-                    await _reply(ctx, online ? CmdText.Bound(mc) : CmdText.BoundOffline(mc));
+                if (prev != null && prev.Mc.Equals(mc, StringComparison.OrdinalIgnoreCase))
+                {
+                    await _reply(ctx, $"你已经绑过 {mc} 了，不用重复绑。");
+                    return true;
+                }
+                // 不直接绑：先给验证码，必须用这个角色在游戏里发一遍，才认定是本人
+                var pending = _rt.CreatePendingBind(ctx, mc, profile.id);
+                var head = prev != null ? $"你原来绑的是 {prev.Mc}，确认是本人后会自动换成 {mc}。\n" : "";
+                await _reply(ctx,
+                    $"{head}身份校验：\n请用 {mc} 这个角色进服，在游戏公屏里发一次这串数字：\n{pending.Code}\n" +
+                    "10 分钟内有效；发完这里会收到「绑定成功」。");
                 return true;
             }
 
@@ -554,15 +558,46 @@ public class Commands
     }
 
     /// <summary>绑定前先确认这个名字在通行证里注册过；没配通行证地址就直接放行</summary>
+    /// <summary>
+    /// 用通行证（authlib-injector / bless skin）查这个名字注册过没。
+    /// 注意：ApiRoot 是完整根地址（形如 https://auth.mc-user.com:233/&lt;站点ID&gt;），
+    /// 只能往后拼路径，不能截掉最后那段 ID，否则它就不是任何服务器的通行证了。
+    /// </summary>
     public async Task<(bool missing, string id)> LookupProfileAsync(string mc)
     {
         var auth = _rt.Settings.Current.Qq.Auth;
         if (string.IsNullOrWhiteSpace(auth.ApiRoot)) return (false, "");
+        var root = auth.ApiRoot.Trim().TrimEnd('/');
+
+        using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(8) };
+        http.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", "MSLX-KajiuliQqBot/1.7");
+
+        // 标准 Yggdrasil 写法：POST {root}/api/profiles/minecraft，body 是名字数组
         try
         {
-            var baseUrl = auth.ApiRoot.TrimEnd('/');
-            using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(8) };
-            var res = await http.GetAsync($"{baseUrl}/api/profiles/minecraft/{Uri.EscapeDataString(mc)}");
+            var body = new StringContent(
+                Newtonsoft.Json.JsonConvert.SerializeObject(new[] { mc }),
+                System.Text.Encoding.UTF8, "application/json");
+            using var res = await http.PostAsync($"{root}/api/profiles/minecraft", body);
+            if (res.StatusCode == System.Net.HttpStatusCode.NoContent) return (true, "");
+            if (res.IsSuccessStatusCode)
+            {
+                var arr = JToken.Parse(await res.Content.ReadAsStringAsync()) as JArray;
+                if (arr == null || arr.Count == 0) return (true, "");
+                var id0 = arr[0]?["id"]?.Value<string>() ?? "";
+                return (false, id0);
+            }
+            _rt.Log("warn", $"通行证 POST 查询返回 {(int)res.StatusCode}，改用 GET 再试一次");
+        }
+        catch (Exception ex)
+        {
+            _rt.Log("warn", $"通行证 POST 查询失败：{ex.Message}");
+        }
+
+        // 有些实现只支持 GET {root}/api/profiles/minecraft/<name>
+        try
+        {
+            using var res = await http.GetAsync($"{root}/api/profiles/minecraft/{Uri.EscapeDataString(mc)}");
             if (res.StatusCode == System.Net.HttpStatusCode.NoContent) return (true, "");
             if (!res.IsSuccessStatusCode) return (false, "");
             var json = JToken.Parse(await res.Content.ReadAsStringAsync());
@@ -572,7 +607,7 @@ public class Commands
         }
         catch (Exception ex)
         {
-            _rt.Log("warn", $"查通行证失败（{ex.Message}），这次先放行绑定");
+            _rt.Log("warn", $"通行证 GET 查询失败：{ex.Message}");
             return (false, "");
         }
     }

@@ -300,6 +300,15 @@ public class ServerHub
         var player = cm.Groups[1].Value;
         var text = cm.Groups[2].Value.Trim();
         if (text.Length == 0) return;
+
+        // 绑定校验：这是他本人用这个角色发的验证码，就当绑定成功，别把验证码当聊天转出去
+        var confirmed = _rt.ConfirmBind(player, text);
+        if (confirmed != null)
+        {
+            _ = _rt.SendToPendingTargetAsync(confirmed, $"✅ 绑定成功：{confirmed.QqName} ↔ {confirmed.Mc}（已在游戏里完成校验）");
+            return;
+        }
+
         _ = _rt.NotifyAsync(cfg, $"**{player}**：{text}");
     }
 

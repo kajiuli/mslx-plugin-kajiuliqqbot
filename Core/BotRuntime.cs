@@ -52,6 +52,20 @@ public class MsgContext
     };
 }
 
+/// <summary>待验证的绑定：玩家必须用这个游戏角色在服里发一次验证码，才认这个 QQ</summary>
+public class PendingBind
+{
+    public string OpenId { get; set; } = "";
+    public string QqName { get; set; } = "";
+    public string Mc { get; set; } = "";
+    public string McUuid { get; set; } = "";
+    public string Code { get; set; } = "";
+    public string Kind { get; set; } = "";
+    public string TargetId { get; set; } = "";
+    public string ChannelId { get; set; } = "";
+    public long ExpireAt { get; set; }
+}
+
 public class RecentTarget
 {
     public string Kind { get; set; } = "";
@@ -76,6 +90,8 @@ public class BotRuntime
 
     public ConcurrentDictionary<int, ServerRuntime> Servers { get; } = new();
     public ConcurrentDictionary<string, RecentTarget> Recent { get; } = new();
+    /// <summary>玩家名（小写）→ 待验证的绑定</summary>
+    public ConcurrentDictionary<string, PendingBind> PendingBinds { get; } = new(StringComparer.OrdinalIgnoreCase);
     public Stats Counters { get; } = new();
 
     private readonly List<LogLine> _logs = new();
@@ -169,7 +185,70 @@ public class BotRuntime
     public List<RecentTarget> RecentTargets() =>
         Recent.Values.OrderByDescending(t => t.At).Take(30).ToList();
 
+    // ---------- 绑定身份校验 ----------
+
+    /// <summary>发起绑定：先给一个 6 位验证码，玩家得用这个角色在游戏里发一遍</summary>
+    public PendingBind CreatePendingBind(MsgContext ctx, string mc, string mcUuid = "")
+    {
+        var code = Random.Shared.Next(100000, 999999).ToString();
+        var p = new PendingBind
+        {
+            OpenId = ctx.UserOpenId,
+            QqName = ctx.DisplayName,
+            Mc = mc,
+            McUuid = mcUuid ?? "",
+            Code = code,
+            Kind = ctx.Kind,
+            TargetId = ctx.TargetId,
+            ChannelId = ctx.ChannelId,
+            ExpireAt = DateTimeOffset.Now.ToUnixTimeMilliseconds() + 10 * 60 * 1000
+        };
+        PendingBinds[mc.ToLowerInvariant()] = p;
+        Log("info", $"发起绑定校验：{ctx.DisplayName} ↔ {mc}，验证码 {code}（10 分钟内有效）");
+        return p;
+    }
+
+    /// <summary>游戏聊天里出现验证码 → 认定是本人，完成绑定</summary>
+    public PendingBind? ConfirmBind(string player, string text)
+    {
+        if (string.IsNullOrWhiteSpace(player) || string.IsNullOrWhiteSpace(text)) return null;
+        if (!PendingBinds.TryGetValue(player.ToLowerInvariant(), out var p)) return null;
+        if (p.ExpireAt < DateTimeOffset.Now.ToUnixTimeMilliseconds())
+        {
+            PendingBinds.TryRemove(player.ToLowerInvariant(), out _);
+            _ = SendToPendingTargetAsync(p, $"⚠️ {p.Mc} 的绑定验证码过期了，重新发一次「绑定 {p.Mc}」拿新码。");
+            return null;
+        }
+        if (!System.Text.RegularExpressions.Regex.IsMatch(text, $@"(?<!\d){p.Code}(?!\d)")) return null;
+        PendingBinds.TryRemove(player.ToLowerInvariant(), out _);
+        Bindings.Bind(p.OpenId, p.QqName, p.Mc, p.McUuid);
+        Log("info", $"绑定校验通过：{p.QqName} ↔ {p.Mc}");
+        return p;
+    }
+
+    /// <summary>往当初发起绑定的那个群 / 频道回一条</summary>
+    public async Task SendToPendingTargetAsync(PendingBind p, string text)
+    {
+        var body = Plain(text);
+        if (string.IsNullOrWhiteSpace(body)) return;
+        try
+        {
+            if (p.Kind == "guild" && !string.IsNullOrWhiteSpace(p.ChannelId)) await Api.SendChannelAsync(p.ChannelId, body);
+            else if (p.Kind == "group" && !string.IsNullOrWhiteSpace(p.TargetId)) await Api.SendGroupAsync(p.TargetId, body);
+            else if (!string.IsNullOrWhiteSpace(p.TargetId)) await Api.SendC2CAsync(p.TargetId, body);
+            Counters.MsgsOut++;
+        }
+        catch (Exception ex)
+        {
+            Log("warn", $"绑定回执发送失败：{ex.Message}");
+        }
+    }
+
     // ---------- 发送 ----------
+
+    /// <summary>QQ 消息是纯文本，把 markdown 的星号去掉，别让玩家看到 **名字**</summary>
+    public static string Plain(string text) =>
+        string.IsNullOrEmpty(text) ? "" : text.Replace("**", "").Replace("__", "");
 
     private static List<string> Split(string text, int max = 900)
     {
@@ -189,6 +268,7 @@ public class BotRuntime
     /// <summary>回一条消息：能被动回复就带上 msg_id（不占主动消息额度）</summary>
     public async Task ReplyAsync(MsgContext ctx, string text)
     {
+        text = Plain(text);
         if (string.IsNullOrWhiteSpace(text)) return;
         foreach (var seg in Split(text))
         {
@@ -218,6 +298,7 @@ public class BotRuntime
     /// <summary>播报：发到服务器配的群和频道，没有 msg_id，属主动消息</summary>
     public async Task NotifyAsync(ServerSection srv, string text)
     {
+        text = Plain(text);
         if (string.IsNullOrWhiteSpace(srv.GroupOpenId) && string.IsNullOrWhiteSpace(srv.ChannelId)) return;
         if (DateTimeOffset.Now.ToUnixTimeMilliseconds() - _activeBrokenAt < 10 * 60 * 1000)
         {
