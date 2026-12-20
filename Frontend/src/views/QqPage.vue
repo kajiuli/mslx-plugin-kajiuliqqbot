@@ -730,7 +730,10 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
       <div class="code-grid">
         <article v-for="b in bindings" :key="b.openId" class="code-card design-card">
           <div class="code-icon head">
-            <img v-if="avatars[b.openId]" class="skin-face" :src="avatars[b.openId]" alt="" />
+            <template v-if="avatars[b.openId]">
+              <img class="skin-face" :src="avatars[b.openId]" alt="" />
+              <img class="skin-hat" :src="avatars[b.openId]" alt="" />
+            </template>
             <span v-else>{{ (b.mc || '?').slice(0, 1).toUpperCase() }}</span>
           </div>
           <div>
@@ -774,15 +777,20 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
 .qq-state { font-size: 18px !important; }
 .qq-state.ok { color: #22a06b; }
 .player-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
-/* 玩家头像：皮肤贴图 64x64，脸部在 (8,8) 的 8x8 区域，放大 8 倍再平移把脸抠出来 */
+/* 玩家头像：皮肤是双层的。
+   底层脸在 (8,8) 的 8x8 区域；帽子层（第二层，带透明）在 (40,8) 的 8x8。
+   两张图都放大 8 倍再平移，把对应区域怼到左上角，帽子层盖在脸上才是真正的头像。 */
 .code-icon.head {
   position: relative; display: block; width: 40px; height: 40px; padding: 0;
   overflow: hidden; border-radius: 10px; background: var(--brand-light); line-height: 40px;
 }
-.code-icon.head .skin-face {
+.code-icon.head .skin-face,
+.code-icon.head .skin-hat {
   position: absolute; top: 0; left: 0; width: 40px; height: 40px;
-  image-rendering: pixelated; transform: translate(-40px, -40px) scale(8); transform-origin: 0 0;
+  image-rendering: pixelated; transform-origin: 0 0;
 }
+.code-icon.head .skin-face { transform: translate(-40px, -40px) scale(8); }
+.code-icon.head .skin-hat { transform: translate(-200px, -40px) scale(8); }
 .chip {
   padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px;
   background: var(--page); color: var(--text); font-size: 12px; cursor: pointer;

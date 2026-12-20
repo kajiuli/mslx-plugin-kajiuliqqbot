@@ -25,7 +25,7 @@ public class MSLXPluginEntry : IPlugin
     public string Id => "mslx-plugin-kajiuli-qqbot";
     public string Name => "Kajiuli QQ 机器人";
     public string Description => "把 QQ 官方机器人和 MSLX 的服务器接起来：群里 @ 它就能查状态、开服停服重启、执行命令、聊天互通，开服/停服/崩溃/玩家进出直接播报到群或频道。走 WebSocket 长连接，不需要公网 IP。";
-    public string Version => "1.7.4";
+    public string Version => "1.7.5";
     public string Icon => "icon.png";
     public string MinSDKVersion => "1.8.0";
     public string Developer => "kajiuli";
