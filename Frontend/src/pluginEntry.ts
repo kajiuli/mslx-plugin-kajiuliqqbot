@@ -3,24 +3,26 @@ import './style.css';
 
 export const pluginConfig = {
     name: 'mslx-plugin-kajiuli-qqbot',
-    version: '1.6.0',
+    version: '1.6.1',
 
     routes: [
-        // 侧边栏里的一级菜单「Kajiuli」，展开后才是插件自己的页面，别在顶上占一行
+        // 一级菜单「Kajiuli」，折叠起来，展开才是插件自己的页面（和 KOOK 插件同一写法）
+        // 子路由必须直接写在 children 里：宿主的 parentName 只认「已经进侧边栏」的菜单，
+        // 指本插件自己声明的一级菜单会解析不到，整条子路由被跳过 → 没有箭头、点进去空白
         {
             path: '/kajiuli',
-            name: 'KajiuliHub',
+            name: 'KajiuliQqBase',
             component: 'HOST_LAYOUT',
+            redirect: '/kajiuli/qq-bot',
             meta: { title: 'Kajiuli', icon: 'app', roleCode: ['admin', 'user'] },
-            children: [],
-        },
-        // 挂到 Kajiuli 下面（宿主按 parentName 找父菜单）
-        {
-            path: 'qq-bot',
-            parentName: 'KajiuliHub',
-            name: 'PluginQqBot',
-            component: QqPage,
-            meta: { title: 'QQ 机器人', icon: 'chat', roleCode: ['admin', 'user'] },
+            children: [
+                {
+                    path: 'qq-bot',
+                    name: 'PluginQqBot',
+                    component: QqPage,
+                    meta: { title: 'QQ 机器人', icon: 'chat', roleCode: ['admin', 'user'] },
+                },
+            ],
         },
         // 老地址兼容：以前是顶层的 /plugin-qq-bot
         {
