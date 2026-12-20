@@ -39,6 +39,7 @@ const instances = ref<{ id: number; name: string; running: boolean }[]>([]);
 const recent = ref<any[]>([]);
 const logs = ref<any[]>([]);
 const bindings = ref<any[]>([]);
+const avatars = ref<Record<string, string>>({});
 const secretInput = ref('');
 const ownerText = ref('');
 const testText = ref('');
@@ -164,7 +165,22 @@ async function loadLogs() {
   } catch { }
 }
 async function loadBindings() {
-  try { bindings.value = await api('/bindings'); } catch { }
+  try {
+    bindings.value = await api('/bindings');
+    // 头像从通行证拿：后端解出皮肤贴图地址，这里按 8x8 的脸部区域裁剪显示
+    bindings.value.forEach(async (b) => {
+      if (!b?.openId) return;
+      try {
+        const r: any = await api(`/avatar?name=${encodeURIComponent(b.mc || '')}&uuid=${encodeURIComponent(b.mcUuid || '')}`);
+        if (r?.skin) avatars.value[b.openId] = r.skin;
+      } catch { }
+    });
+  } catch { }
+}
+
+function headStyle(openId: string) {
+  const url = avatars.value[openId];
+  return url ? { backgroundImage: `url("${url}")` } : {};
 }
 async function refresh() {
   try { status.value = await api('/status'); } catch { }
@@ -335,8 +351,8 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
     <section class="hero design-card">
       <div>
         <div class="eyebrow">KAJIULI QQ BOT · {{ status?.qq?.selfName || 'QQ 官方机器人' }}</div>
-        <h1>QQ 机器人</h1>
-        <p>群 / 频道里 @ 一下就能查状态、开服停服、管玩家；事件播报、定时播报、日志告警都在这一页配。</p>
+        <h1>QQ Bot</h1>
+        <p>QQ 机器人：群 / 频道里 @ 一下就能查状态、开服停服、管玩家；事件播报、定时播报、日志告警都在这一页配。</p>
       </div>
       <div class="hero-actions">
         <button class="button ghost" :disabled="busy === 'reload'" @click="reloadConfig">重新读配置</button>
@@ -710,7 +726,9 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
       </div>
       <div class="code-grid">
         <article v-for="b in bindings" :key="b.openId" class="code-card design-card">
-          <div class="code-icon">#</div>
+          <div class="code-icon head" :style="headStyle(b.openId)">
+            {{ avatars[b.openId] ? '' : (b.mc || '?').slice(0, 1).toUpperCase() }}
+          </div>
           <div>
             <div class="code-name"><strong>{{ b.mc || '未绑定' }}</strong><span class="enabled">{{ b.qqName || 'QQ 用户' }}</span></div>
             <p>{{ b.openId }}</p>
@@ -752,6 +770,13 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
 .qq-state { font-size: 18px !important; }
 .qq-state.ok { color: #22a06b; }
 .player-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+/* 玩家头像：皮肤贴图 64x64，脸部在 (8,8) 的 8x8 区域 */
+.code-icon.head {
+  width: 40px; height: 40px; padding: 0; overflow: hidden;
+  background-color: var(--brand-light); background-repeat: no-repeat;
+  background-size: 320px 320px; background-position: -40px -40px;
+  image-rendering: pixelated; font-size: 15px; line-height: 40px;
+}
 .chip {
   padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px;
   background: var(--page); color: var(--text); font-size: 12px; cursor: pointer;

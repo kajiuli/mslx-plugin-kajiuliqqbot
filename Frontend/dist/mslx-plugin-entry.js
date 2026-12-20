@@ -1,45 +1,45 @@
-(function(){"use strict";try{if(typeof document<"u"){var a=document.createElement("style");a.appendChild(document.createTextNode('.modal .field>span[data-v-e13089ae]{display:block;margin-bottom:7px;font-size:12px;font-weight:650}.modal .check[data-v-e13089ae]{display:flex;gap:9px;align-items:center;margin:0 0 8px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--surface);cursor:pointer;font-size:13px;font-weight:500}.modal .check[data-v-e13089ae]:hover{border-color:color-mix(in srgb,var(--brand) 42%,var(--line))}.modal .check input[data-v-e13089ae]{flex:0 0 16px;width:16px;height:16px;margin:0;padding:0;border-radius:4px;accent-color:var(--brand)}.modal .check span[data-v-e13089ae]{display:inline;margin:0;font-size:13px;font-weight:500}.modal .check-list[data-v-e13089ae]{margin-top:2px;max-height:240px;overflow:auto;padding-right:2px}.modal .check-list .hint[data-v-e13089ae]{margin:6px 0 0;color:var(--muted);font-size:11px}.code-actions[data-v-e13089ae]{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.edit-button[data-v-e13089ae]{padding:6px 10px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--text);font-size:12px;cursor:pointer}.edit-button[data-v-e13089ae]:hover{border-color:var(--brand);color:var(--brand)}.mslx-page[data-v-e13089ae]{--brand:#2a6fd6;--brand-light:#e3f1ff;--surface:#ffffff;--page:#f7fbff;--text:#14304d;--muted:#5f7c99;--line:#c9dff5;min-height:100%;padding:22px;color:var(--text);background:linear-gradient(180deg,#eef7ff,#f7fbff 320px)}button[data-v-e13089ae],input[data-v-e13089ae],select[data-v-e13089ae]{font:inherit}.hero[data-v-e13089ae]{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:28px 30px;border:1px solid rgba(91,91,214,.16);border-radius:20px;background:linear-gradient(125deg,var(--surface),var(--brand-light));box-shadow:0 12px 38px #28305a12}.eyebrow[data-v-e13089ae]{color:var(--brand);font-size:11px;font-weight:800;letter-spacing:.16em}.hero h1[data-v-e13089ae],.page-heading h2[data-v-e13089ae]{margin:7px 0 6px;font-size:26px;line-height:1.2}.hero p[data-v-e13089ae],.page-heading p[data-v-e13089ae]{margin:0;color:var(--muted)}.hero-actions[data-v-e13089ae]{display:flex;gap:10px;flex-shrink:0}.button[data-v-e13089ae]{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 17px;border:1px solid transparent;border-radius:9px;font-weight:650;text-decoration:none;cursor:pointer;transition:.18s}.button[data-v-e13089ae]:disabled{opacity:.45;cursor:not-allowed}.button.primary[data-v-e13089ae]{color:#fff;background:var(--brand);box-shadow:0 6px 15px #5b5bd633}.button.primary[data-v-e13089ae]:hover:not(:disabled){filter:brightness(1.06);transform:translateY(-1px)}.button.ghost[data-v-e13089ae]{color:var(--text);border-color:var(--line);background:var(--surface)}.metrics[data-v-e13089ae]{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:15px 0}.metrics article[data-v-e13089ae]{position:relative;padding:17px 19px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}.metrics article[data-v-e13089ae]:after{content:"";position:absolute;right:-12px;bottom:-22px;width:60px;height:60px;border-radius:50%;background:var(--brand-light)}.metrics span[data-v-e13089ae],.metrics small[data-v-e13089ae]{display:block;color:var(--muted);font-size:12px}.metrics strong[data-v-e13089ae]{display:block;margin:4px 0 2px;font-size:25px}.metrics .warning strong[data-v-e13089ae]{color:#e37318}.section-tabs[data-v-e13089ae]{display:flex;gap:5px;width:max-content;padding:4px;border:1px solid var(--line);border-radius:11px;background:var(--surface)}.section-tabs button[data-v-e13089ae],.panel-tabs button[data-v-e13089ae]{border:0;color:var(--muted);background:transparent;cursor:pointer}.section-tabs button[data-v-e13089ae]{padding:9px 15px;border-radius:8px}.section-tabs button.active[data-v-e13089ae]{color:var(--brand);background:var(--brand-light);font-weight:700}.section-tabs b[data-v-e13089ae]{padding:1px 6px;border-radius:10px;background:#5b5bd61f;font-size:11px}.workspace[data-v-e13089ae]{display:grid;grid-template-columns:238px minmax(0,1fr);gap:14px;margin-top:14px}.instance-rail[data-v-e13089ae],.instance-panel[data-v-e13089ae],.single-panel[data-v-e13089ae]{border:1px solid var(--line);border-radius:16px;background:var(--surface)}.instance-rail[data-v-e13089ae]{align-self:start;padding:10px}.rail-title[data-v-e13089ae]{display:flex;justify-content:space-between;align-items:center;padding:7px 8px 12px}.rail-title span[data-v-e13089ae],.rail-title small[data-v-e13089ae]{display:block}.rail-title span[data-v-e13089ae]{font-weight:750}.rail-title small[data-v-e13089ae]{margin-top:2px;color:var(--muted);font-size:11px}.icon-button[data-v-e13089ae]{width:31px;height:31px;border:1px solid var(--line);border-radius:8px;color:var(--muted);background:transparent;cursor:pointer}.instance-button[data-v-e13089ae]{display:grid;grid-template-columns:9px 1fr 12px;gap:10px;align-items:center;width:100%;padding:12px 10px;border:0;border-radius:10px;text-align:left;color:var(--text);background:transparent;cursor:pointer}.instance-button[data-v-e13089ae]:hover{background:var(--page)}.instance-button.active[data-v-e13089ae]{background:var(--brand-light)}.instance-button span strong[data-v-e13089ae],.instance-button span small[data-v-e13089ae]{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.instance-button span small[data-v-e13089ae]{margin-top:3px;color:var(--muted);font-size:11px}.instance-button i[data-v-e13089ae]{color:var(--muted);font-style:normal}.status-dot[data-v-e13089ae]{width:8px;height:8px;border-radius:50%}.status-dot.stopped[data-v-e13089ae]{background:#22a06b;box-shadow:0 0 0 3px #22a06b1f}.status-dot.running[data-v-e13089ae]{background:#e34d59;box-shadow:0 0 0 3px #e34d591f}.instance-panel[data-v-e13089ae]{min-width:0;overflow:hidden}.instance-head[data-v-e13089ae]{display:flex;justify-content:space-between;align-items:center;padding:20px 23px;border-bottom:1px solid var(--line)}.head-line[data-v-e13089ae]{display:flex;gap:10px;align-items:center}.head-line h2[data-v-e13089ae]{margin:0;font-size:21px}.instance-head p[data-v-e13089ae]{max-width:600px;margin:5px 0 0;overflow:hidden;color:var(--muted);font-size:12px;text-overflow:ellipsis;white-space:nowrap}.status-pill[data-v-e13089ae]{padding:3px 8px;border-radius:20px;font-size:11px}.status-pill.stopped[data-v-e13089ae]{color:#087a50;background:#e7f7f1}.status-pill.running[data-v-e13089ae]{color:#b4232e;background:#fff0f1}.release-badge[data-v-e13089ae]{text-align:right}.release-badge small[data-v-e13089ae],.release-badge strong[data-v-e13089ae]{display:block}.release-badge small[data-v-e13089ae]{color:var(--muted);font-size:11px}.release-badge strong[data-v-e13089ae]{margin-top:4px;font-family:ui-monospace,monospace;font-size:13px}.flow[data-v-e13089ae]{display:flex;align-items:center;padding:16px 23px;background:var(--page)}.flow span[data-v-e13089ae]{display:flex;gap:7px;align-items:center;color:var(--muted);font-size:12px;white-space:nowrap}.flow span b[data-v-e13089ae]{display:grid;width:22px;height:22px;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--surface);font-size:11px}.flow span.done[data-v-e13089ae]{color:var(--text)}.flow span.done b[data-v-e13089ae]{border-color:var(--brand);color:#fff;background:var(--brand)}.flow i[data-v-e13089ae]{flex:1;height:1px;margin:0 9px;background:var(--line)}.panel-tabs[data-v-e13089ae]{display:flex;padding:0 22px;border-bottom:1px solid var(--line)}.panel-tabs button[data-v-e13089ae]{position:relative;padding:15px 17px}.panel-tabs button.active[data-v-e13089ae]{color:var(--brand);font-weight:700}.panel-tabs button.active[data-v-e13089ae]:after{content:"";position:absolute;right:15px;bottom:-1px;left:15px;height:2px;background:var(--brand)}.panel-tabs em[data-v-e13089ae]{margin-left:4px;padding:1px 5px;border-radius:9px;color:#fff;background:#e37318;font-size:10px;font-style:normal}.content-card[data-v-e13089ae],.files-section[data-v-e13089ae]{padding:22px}.card-heading[data-v-e13089ae],.scan-toolbar[data-v-e13089ae],.page-heading[data-v-e13089ae]{display:flex;justify-content:space-between;gap:18px;align-items:center}.card-heading h3[data-v-e13089ae],.scan-toolbar h3[data-v-e13089ae]{margin:0 0 4px;font-size:16px}.card-heading p[data-v-e13089ae],.scan-toolbar p[data-v-e13089ae]{margin:0;color:var(--muted);font-size:12px}.form-grid[data-v-e13089ae]{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}.form-grid label>span[data-v-e13089ae],.modal label>span[data-v-e13089ae]{display:block;margin-bottom:7px;font-size:12px;font-weight:650}.form-grid input[data-v-e13089ae],.form-grid select[data-v-e13089ae],.modal input[data-v-e13089ae],.modal select[data-v-e13089ae],.code-tools input[data-v-e13089ae],.code-tools select[data-v-e13089ae],.list-tools input[data-v-e13089ae],.side-select[data-v-e13089ae]{width:100%;height:38px;padding:0 11px;border:1px solid var(--line);border-radius:8px;outline:none;color:var(--text);background:var(--surface)}.form-grid input[data-v-e13089ae]:focus,.form-grid select[data-v-e13089ae]:focus,.modal input[data-v-e13089ae]:focus,.modal select[data-v-e13089ae]:focus,.list-tools input[data-v-e13089ae]:focus{border-color:var(--brand);box-shadow:0 0 0 3px #5b5bd61a}.directory-overview[data-v-e13089ae]{display:flex;justify-content:space-between;gap:24px;align-items:flex-end}.directory-overview h3[data-v-e13089ae]{margin:7px 0 5px;font-size:18px}.directory-overview p[data-v-e13089ae]{max-width:720px;margin:0;color:var(--muted);font-size:12px;line-height:1.7}.directory-total[data-v-e13089ae]{display:flex;gap:6px;align-items:baseline;white-space:nowrap}.directory-total strong[data-v-e13089ae]{color:var(--brand);font-size:32px}.directory-total span[data-v-e13089ae]{color:var(--muted);font-size:12px}.directory-grid[data-v-e13089ae]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}.directory-card[data-v-e13089ae]{position:relative;display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:13px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:13px;background:color-mix(in srgb,var(--surface) 94%,transparent);cursor:pointer;transition:.18s}.directory-card[data-v-e13089ae]:hover{border-color:color-mix(in srgb,var(--brand) 42%,var(--line));transform:translateY(-1px)}.directory-card.active[data-v-e13089ae]{border-color:color-mix(in srgb,var(--brand) 55%,var(--line));background:color-mix(in srgb,var(--brand-light) 72%,var(--surface))}.directory-card input[data-v-e13089ae]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.directory-icon[data-v-e13089ae]{display:grid;width:46px;height:46px;place-items:center;border-radius:12px;color:var(--muted);background:var(--page);font-weight:800}.directory-card.active .directory-icon[data-v-e13089ae]{color:var(--brand);background:var(--surface);box-shadow:0 5px 14px #5b5bd61a}.directory-content[data-v-e13089ae],.directory-title[data-v-e13089ae],.directory-description[data-v-e13089ae],.directory-files[data-v-e13089ae]{display:block}.directory-title[data-v-e13089ae]{display:flex;gap:8px;align-items:center}.directory-title strong[data-v-e13089ae]{font-size:14px}.directory-title code[data-v-e13089ae],.directory-hint code[data-v-e13089ae]{padding:2px 6px;border-radius:5px;color:var(--brand);background:#5b5bd617;font-size:10px}.directory-description[data-v-e13089ae]{margin-top:5px;color:var(--muted);font-size:11px}.directory-files[data-v-e13089ae]{margin-top:7px;color:var(--muted);font-size:10px}.directory-state[data-v-e13089ae]{padding:5px 8px;border-radius:7px;color:var(--muted);background:var(--page);font-size:10px;white-space:nowrap}.directory-card.active .directory-state[data-v-e13089ae]{color:var(--brand);background:var(--surface);font-weight:700}.directory-hint[data-v-e13089ae]{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:14px;padding:14px 16px;border:1px dashed var(--line);border-radius:11px;background:var(--page)}.directory-hint strong[data-v-e13089ae],.directory-hint p[data-v-e13089ae]{display:inline}.directory-hint p[data-v-e13089ae],.directory-hint>span[data-v-e13089ae]{margin:0;color:var(--muted);font-size:11px}.directory-hint>span[data-v-e13089ae]{white-space:nowrap}.directory-actions[data-v-e13089ae]{padding-top:2px}.action-row[data-v-e13089ae],.sticky-actions[data-v-e13089ae]{display:flex;justify-content:space-between;align-items:center;margin-top:18px;color:var(--muted);font-size:12px}.action-row>div[data-v-e13089ae],.scan-toolbar>div[data-v-e13089ae]:last-child,.sticky-actions>div[data-v-e13089ae]{display:flex;gap:9px}.unsaved[data-v-e13089ae]{color:#d46b08}.notice[data-v-e13089ae]{margin-top:14px;padding:11px 13px;border-radius:8px;font-size:12px}.notice.warning[data-v-e13089ae]{color:#9a5700;background:#fff5e5}.file-summary[data-v-e13089ae]{display:flex;gap:18px;align-items:center;margin:15px 0;padding:11px 14px;border-radius:10px;color:var(--muted);background:var(--page);font-size:12px}.file-summary b[data-v-e13089ae]{color:var(--text)}.file-summary .danger[data-v-e13089ae]{color:#c33}.split-lists[data-v-e13089ae]{display:grid;grid-template-columns:1fr 1fr;gap:13px}.file-column[data-v-e13089ae]{min-width:0;border:1px solid var(--line);border-radius:13px;overflow:hidden}.file-column>header[data-v-e13089ae]{display:flex;justify-content:space-between;align-items:center;padding:14px 15px}.file-column>header h3[data-v-e13089ae]{margin:0 0 3px;font-size:14px}.file-column>header p[data-v-e13089ae]{margin:0;color:var(--muted);font-size:11px}.file-column>header>span[data-v-e13089ae]{display:grid;width:29px;height:29px;place-items:center;border-radius:8px;font-weight:750}.server-column>header[data-v-e13089ae]{background:#f7f8fa}.server-column>header>span[data-v-e13089ae]{color:#53606f;background:#e9edf2}.sync-column>header[data-v-e13089ae]{background:var(--brand-light)}.sync-column>header>span[data-v-e13089ae]{color:var(--brand);background:#5b5bd61f}.list-tools[data-v-e13089ae]{display:flex;gap:7px;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.list-tools input[data-v-e13089ae]{height:33px}.list-tools button[data-v-e13089ae],.batch-bar button[data-v-e13089ae]{border:1px solid var(--line);border-radius:7px;color:var(--text);background:var(--surface);white-space:nowrap;cursor:pointer;font-size:11px}.batch-bar[data-v-e13089ae]{display:flex;gap:5px;align-items:center;padding:8px 10px;color:var(--brand);background:var(--brand-light);font-size:11px}.batch-bar b[data-v-e13089ae]{margin-right:auto}.batch-bar button[data-v-e13089ae]{padding:5px 7px}.file-list[data-v-e13089ae]{max-height:520px;overflow:auto}.file-item[data-v-e13089ae]{display:flex;gap:9px;align-items:center;padding:10px;border-bottom:1px solid var(--line)}.file-item[data-v-e13089ae]:last-child{border-bottom:0}.file-item[data-v-e13089ae]:hover{background:var(--page)}.file-item.pending[data-v-e13089ae]{background:#fffaf1}.file-main[data-v-e13089ae]{min-width:0;flex:1}.file-main strong[data-v-e13089ae],.file-main small[data-v-e13089ae]{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.file-main strong[data-v-e13089ae]{font-size:12px}.file-main small[data-v-e13089ae],.file-main p[data-v-e13089ae]{color:var(--muted);font-size:10px}.file-main p[data-v-e13089ae]{margin:3px 0 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.file-actions[data-v-e13089ae]{display:flex;gap:5px;align-items:center}.file-actions span[data-v-e13089ae]{padding:3px 6px;border-radius:5px;font-size:10px;white-space:nowrap}.server-tag[data-v-e13089ae]{color:#53606f;background:#e9edf2}.pending-tag[data-v-e13089ae]{color:#a15c00;background:#fff0d5}.file-actions button[data-v-e13089ae],.move-back[data-v-e13089ae]{width:27px;height:27px;border:1px solid var(--line);border-radius:6px;color:var(--brand);background:var(--surface);cursor:pointer}.move-back[data-v-e13089ae]{flex:0 0 auto}.side-select[data-v-e13089ae]{width:105px;height:29px;padding:0 5px;font-size:10px}.sticky-actions[data-v-e13089ae]{position:sticky;bottom:0;padding:13px 14px;border:1px solid var(--line);border-radius:11px;background:color-mix(in srgb,var(--surface) 92%,transparent);box-shadow:0 8px 24px #1e28461a;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}.single-panel[data-v-e13089ae]{margin-top:14px;padding:24px}.page-heading h2[data-v-e13089ae]{font-size:23px}.code-tools[data-v-e13089ae]{display:grid;grid-template-columns:220px 1fr auto;gap:10px;align-items:center;margin:20px 0 13px;padding:12px;border-radius:11px;background:var(--page)}.code-tools input[data-v-e13089ae],.code-tools select[data-v-e13089ae]{height:36px}.code-tools span[data-v-e13089ae]{color:var(--muted);font-size:12px}.code-grid[data-v-e13089ae]{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.code-card[data-v-e13089ae]{display:grid;grid-template-columns:38px 1fr auto;gap:12px;align-items:center;padding:15px;border:1px solid var(--line);border-radius:12px}.code-card.revoked[data-v-e13089ae]{opacity:.72}.code-icon[data-v-e13089ae]{display:grid;width:38px;height:38px;place-items:center;border-radius:10px;color:var(--brand);background:var(--brand-light);font-weight:800}.code-name[data-v-e13089ae]{display:flex;gap:8px;align-items:center}.code-name span[data-v-e13089ae]{padding:2px 6px;border-radius:8px;font-size:10px}.code-name .enabled[data-v-e13089ae]{color:#087a50;background:#e7f7f1}.code-name .disabled[data-v-e13089ae]{color:#777;background:#eee}.code-card p[data-v-e13089ae],.code-card small[data-v-e13089ae]{margin:3px 0 0;color:var(--muted);font-size:11px}.danger-button[data-v-e13089ae],.delete-button[data-v-e13089ae]{padding:6px 9px;border:1px solid #f1b6ba;border-radius:7px;color:#c62f3a;background:#fff7f7;cursor:pointer}.delete-button[data-v-e13089ae]{border-color:#d8dce3;color:#596273;background:var(--surface)}.guide-grid[data-v-e13089ae]{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.guide-grid article[data-v-e13089ae]{padding:19px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,var(--surface),var(--page))}.guide-grid b[data-v-e13089ae]{color:var(--brand);font-size:12px}.guide-grid h3[data-v-e13089ae]{margin:18px 0 7px;font-size:15px}.guide-grid p[data-v-e13089ae]{margin:0;color:var(--muted);font-size:12px;line-height:1.7}.source-card[data-v-e13089ae]{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding:18px 20px;border-radius:13px;color:#fff;background:linear-gradient(120deg,#4343ad,#6c63e8)}.source-card span[data-v-e13089ae],.source-card strong[data-v-e13089ae],.source-card small[data-v-e13089ae]{display:block}.source-card span[data-v-e13089ae],.source-card small[data-v-e13089ae]{opacity:.75;font-size:11px}.source-card strong[data-v-e13089ae]{margin:5px 0;font-family:ui-monospace,monospace}.source-card .button.primary[data-v-e13089ae]{color:var(--brand);background:#fff}.empty[data-v-e13089ae]{text-align:center;color:var(--muted)}.empty.compact[data-v-e13089ae]{padding:18px;font-size:12px}.empty.large[data-v-e13089ae]{padding:50px 20px;border:1px dashed var(--line);border-radius:12px}.empty.large>div[data-v-e13089ae]{font-size:27px}.empty.large h3[data-v-e13089ae]{margin:8px 0 5px;color:var(--text)}.empty.large p[data-v-e13089ae]{margin:0 0 14px}.empty.full[data-v-e13089ae]{grid-column:1/-1}.modal-backdrop[data-v-e13089ae]{position:fixed;z-index:9999;inset:0;display:grid;place-items:center;padding:20px;background:#0e142185;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}.modal[data-v-e13089ae]{position:relative;width:min(430px,100%);padding:25px;border-radius:16px;background:var(--surface);box-shadow:0 25px 70px #00000040}.modal h2[data-v-e13089ae]{margin:8px 0 6px}.modal>p[data-v-e13089ae]{margin:0 0 18px;color:var(--muted);font-size:12px}.modal label[data-v-e13089ae]{display:block;margin-top:13px}.modal-close[data-v-e13089ae]{position:absolute;top:13px;right:13px;width:30px;height:30px;border:0;border-radius:8px;color:var(--muted);background:var(--page);cursor:pointer}.modal-actions[data-v-e13089ae]{display:flex;justify-content:flex-end;gap:8px;margin-top:21px}.success-modal[data-v-e13089ae]{text-align:center}.success-mark[data-v-e13089ae]{display:grid;width:48px;height:48px;margin:0 auto 10px;place-items:center;border-radius:50%;color:#fff;background:#22a06b;font-size:22px}.raw-code[data-v-e13089ae]{padding:14px;border:1px dashed var(--brand);border-radius:9px;overflow-wrap:anywhere;color:var(--brand);background:var(--brand-light);font-family:ui-monospace,monospace}.success-modal .modal-actions[data-v-e13089ae]{justify-content:center}@media(max-width:1100px){.metrics[data-v-e13089ae]{grid-template-columns:repeat(2,1fr)}.split-lists[data-v-e13089ae],.directory-grid[data-v-e13089ae]{grid-template-columns:1fr}.guide-grid[data-v-e13089ae]{grid-template-columns:repeat(2,1fr)}}@media(max-width:760px){.mslx-page[data-v-e13089ae]{padding:12px}.hero[data-v-e13089ae],.page-heading[data-v-e13089ae],.scan-toolbar[data-v-e13089ae],.source-card[data-v-e13089ae],.directory-overview[data-v-e13089ae],.directory-hint[data-v-e13089ae]{align-items:flex-start;flex-direction:column}.hero-actions[data-v-e13089ae]{width:100%}.hero-actions .button[data-v-e13089ae]{flex:1}.workspace[data-v-e13089ae]{grid-template-columns:1fr}.instance-rail[data-v-e13089ae]{display:flex;gap:7px;overflow:auto}.rail-title[data-v-e13089ae]{min-width:135px}.instance-button[data-v-e13089ae]{min-width:170px}.metrics[data-v-e13089ae]{grid-template-columns:1fr 1fr}.flow[data-v-e13089ae]{overflow:auto}.form-grid[data-v-e13089ae],.code-grid[data-v-e13089ae],.guide-grid[data-v-e13089ae],.code-tools[data-v-e13089ae]{grid-template-columns:1fr}.instance-head[data-v-e13089ae]{align-items:flex-start;flex-direction:column;gap:12px}.release-badge[data-v-e13089ae]{text-align:left}.file-summary[data-v-e13089ae]{align-items:flex-start;flex-direction:column;gap:5px}.sticky-actions[data-v-e13089ae]{align-items:flex-start;flex-direction:column;gap:10px}.panel-tabs[data-v-e13089ae]{overflow:auto}.panel-tabs button[data-v-e13089ae]{white-space:nowrap}.directory-card[data-v-e13089ae]{grid-template-columns:40px minmax(0,1fr)}.directory-icon[data-v-e13089ae]{width:40px;height:40px}.directory-state[data-v-e13089ae]{grid-column:2;justify-self:start}}.modal .check[data-v-e13089ae]{display:flex;flex-direction:row;justify-content:flex-start;align-items:center;gap:9px}.modal .check input[data-v-e13089ae]{order:0;flex:0 0 16px;width:16px;height:16px;min-width:16px;margin:0;padding:0}.modal .check span[data-v-e13089ae]{order:1;flex:1 1 auto;text-align:left;margin:0}.hero[data-v-e13089ae]{position:relative;overflow:hidden;border:0;border-radius:18px;padding:32px 34px;background:linear-gradient(125deg,#eef7ff,#fff 58%,#e3f1ff);box-shadow:0 12px 32px #14304d12}.hero[data-v-e13089ae]:before{content:"";position:absolute;right:-80px;top:-110px;width:330px;height:330px;border-radius:50%;background:#d8ebff;opacity:.75}.hero[data-v-e13089ae]:after{content:"";position:absolute;right:70px;bottom:-140px;width:250px;height:250px;border-radius:50%;background:#e8f3ff}.hero>div[data-v-e13089ae]{position:relative;z-index:1}.hero h1[data-v-e13089ae]{color:#14304d;font-size:28px;font-weight:800;letter-spacing:.01em}.hero p[data-v-e13089ae]{color:#5f7c99}.eyebrow[data-v-e13089ae]{color:#2a6fd6;letter-spacing:.15em}.button[data-v-e13089ae]{border-radius:10px}.button.primary[data-v-e13089ae]{background:#2a6fd6;box-shadow:0 8px 18px #2a6fd638}.button.ghost[data-v-e13089ae]{border-color:#c9dff5;background:#fff;color:#14304d}.button.ghost[data-v-e13089ae]:hover:not(:disabled){border-color:#2a6fd6;color:#2a6fd6}.metrics article[data-v-e13089ae]{border-radius:14px;border-color:#dcebfb;background:#fff;box-shadow:0 6px 18px #14304d0a}.metrics article[data-v-e13089ae]:after{background:#eaf4ff}.metrics strong[data-v-e13089ae]{color:#14304d}.section-tabs[data-v-e13089ae]{border-radius:12px;border-color:#dcebfb}.section-tabs button.active[data-v-e13089ae],.panel-tabs button.active[data-v-e13089ae]{color:#2a6fd6;background:#e3f1ff;font-weight:700}.section-tabs b[data-v-e13089ae]{background:#e3f1ff;color:#2a6fd6}.page-heading h2[data-v-e13089ae],.card-heading h3[data-v-e13089ae],.scan-toolbar h3[data-v-e13089ae]{color:#14304d}.page-heading>div>h2[data-v-e13089ae]{position:relative;padding-left:14px}.page-heading>div>h2[data-v-e13089ae]:before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:2px;background:#2a6fd6}.design-card[data-v-e13089ae]{border-color:#dcebfb;box-shadow:0 6px 18px #14304d0a}.file-column[data-v-e13089ae]{background:#fff;border-radius:14px}.file-column>header[data-v-e13089ae]{padding-bottom:10px;border-bottom:1px solid #e5f0fb}.file-column>header h3[data-v-e13089ae]{color:#14304d}.file-item[data-v-e13089ae]{border:1px solid #dcebfb;border-radius:11px;background:#f2f8ff;transition:.16s}.file-item[data-v-e13089ae]:hover{border-color:#a9bfd4;background:#e3f1ff}.file-item.pending[data-v-e13089ae]{background:#fff8e3;border-color:#ffe9a8}.file-main strong[data-v-e13089ae]{color:#14304d}.file-main small[data-v-e13089ae],.file-main p[data-v-e13089ae]{color:#5f7c99}.pending-tag[data-v-e13089ae]{color:#8a5b00;background:#ffefb0}.server-tag[data-v-e13089ae]{color:#5f7c99;background:#e8f1fa}.list-tools input[data-v-e13089ae],.code-tools input[data-v-e13089ae],.code-tools select[data-v-e13089ae],.modal input[data-v-e13089ae],.modal select[data-v-e13089ae],.side-select[data-v-e13089ae],.form-grid input[data-v-e13089ae],.form-grid select[data-v-e13089ae]{border-color:#c9dff5;background:#fff}.list-tools button[data-v-e13089ae]{color:#2a6fd6}.batch-bar[data-v-e13089ae]{background:#e3f1ff;border:1px solid #c9dff5;color:#14304d;border-radius:9px}.batch-bar button[data-v-e13089ae]{color:#2a6fd6}.sticky-actions[data-v-e13089ae]{background:linear-gradient(180deg,#f7fbff66,#f7fbff)}.notice.warning[data-v-e13089ae]{color:#6b4c00;background:#fff6de;border:1px solid #ffe9a8;border-radius:10px}.notice[data-v-e13089ae]{color:#2a6fd6;background:#eaf4ff;border-radius:10px}.code-tools[data-v-e13089ae]{border:1px solid #dcebfb;border-radius:11px;background:#fff}.code-card[data-v-e13089ae]{border-radius:14px;border-color:#dcebfb}.code-card .code-icon[data-v-e13089ae]{color:#2a6fd6;background:#e3f1ff;border-radius:10px}.code-card.revoked[data-v-e13089ae]{opacity:.6}.code-name strong[data-v-e13089ae]{color:#14304d}.code-card p[data-v-e13089ae]{color:#5f7c99}.code-card small[data-v-e13089ae]{color:#8aa2b8}.edit-button[data-v-e13089ae]{border-color:#c9dff5;color:#2a6fd6;background:#f2f8ff}.edit-button[data-v-e13089ae]:hover{background:#e3f1ff;border-color:#2a6fd6}.danger-button[data-v-e13089ae]{color:#c0504d;border-color:#f0cdcb;background:#fdf4f3;border-radius:8px}.delete-button[data-v-e13089ae]{color:#5f7c99;border-color:#c9dff5;background:#fff;border-radius:8px}.modal[data-v-e13089ae]{border-radius:18px;border:1px solid #dcebfb;box-shadow:0 24px 60px #14304d2e;background:#fff}.modal h2[data-v-e13089ae]{color:#14304d}.modal p[data-v-e13089ae],.modal-close[data-v-e13089ae]{color:#5f7c99}.success-modal .success-mark[data-v-e13089ae]{color:#fff;background:#2a6fd6}.raw-code[data-v-e13089ae]{color:#14304d;background:#e3f1ff;border:1px dashed #a9bfd4;border-radius:12px;letter-spacing:.06em}.source-card[data-v-e13089ae]{border-radius:14px;border-color:#dcebfb;background:linear-gradient(120deg,#f2f8ff,#fff)}.source-card strong[data-v-e13089ae]{color:#14304d}.source-card small[data-v-e13089ae]{color:#5f7c99}.guide-grid article[data-v-e13089ae]{border:1px solid #dcebfb;border-radius:13px;background:#f7fbff}.guide-grid article b[data-v-e13089ae]{color:#2a6fd6}.guide-grid h3[data-v-e13089ae]{color:#14304d}.guide-grid p[data-v-e13089ae]{color:#5f7c99}.directory-card[data-v-e13089ae]{border-color:#dcebfb;border-radius:13px;background:#fff}.directory-card.active[data-v-e13089ae]{border-color:#2a6fd6;background:#f2f8ff}.directory-card.active .directory-state[data-v-e13089ae]{color:#2a6fd6;background:#e3f1ff}.directory-hint[data-v-e13089ae]{border:1px dashed #c9dff5;background:#f7fbff;border-radius:11px}.directory-state[data-v-e13089ae]{background:#f2f8ff;color:#5f7c99}[theme-mode=dark] .mslx-page{--brand:#4f9bff;--brand-light:#1e2b40;--surface:#1b2230;--page:#141a24;--text:#e6edf6;--muted:#93a6bf;--line:#2c374a;color:var(--text);background:linear-gradient(180deg,#182233,#141a24 320px)}[theme-mode=dark] .mslx-page h1,[theme-mode=dark] .mslx-page h2,[theme-mode=dark] .mslx-page h3,[theme-mode=dark] .mslx-page h4{color:#e6edf6}[theme-mode=dark] .mslx-page small,[theme-mode=dark] .mslx-page p{color:var(--muted)}[theme-mode=dark] .mslx-page code{background:#22304a;color:#8dc0ff}[theme-mode=dark] .mslx-page .hero{background:linear-gradient(125deg,#1c2637,#1b2230 58%,#182b44);box-shadow:0 12px 32px #00000059}[theme-mode=dark] .mslx-page .hero:before{background:#22406b;opacity:.45}[theme-mode=dark] .mslx-page .hero:after{background:#1b2c46}[theme-mode=dark] .mslx-page .hero h1{color:#f2f7ff}[theme-mode=dark] .mslx-page .hero p{color:#93a6bf}[theme-mode=dark] .mslx-page .eyebrow{color:#6fb0ff}[theme-mode=dark] .mslx-page .button.primary{background:#2f6fd0;color:#fff;box-shadow:0 8px 18px #00000059}[theme-mode=dark] .mslx-page .button.primary:hover:not(:disabled){background:#3b82f6}[theme-mode=dark] .mslx-page .button.ghost{background:#1b2230;border-color:#2c374a;color:#dbe6f4}[theme-mode=dark] .mslx-page .button.ghost:hover:not(:disabled){border-color:#4f9bff;color:#6fb0ff}[theme-mode=dark] .mslx-page .metrics article{background:#1b2230;border-color:#2c374a;box-shadow:none}[theme-mode=dark] .mslx-page .metrics article:after{background:#21314a}[theme-mode=dark] .mslx-page .metrics span,[theme-mode=dark] .mslx-page .metrics small{color:var(--muted)}[theme-mode=dark] .mslx-page .metrics strong{color:#e6edf6}[theme-mode=dark] .mslx-page .metrics .warning strong{color:#ffb26b}[theme-mode=dark] .mslx-page .section-tabs{background:#1b2230;border-color:#2c374a}[theme-mode=dark] .mslx-page .section-tabs button{color:#93a6bf}[theme-mode=dark] .mslx-page .section-tabs button.active,[theme-mode=dark] .mslx-page .panel-tabs button.active,[theme-mode=dark] .mslx-page .section-tabs b{background:#1e2b40;color:#6fb0ff}[theme-mode=dark] .mslx-page .design-card,[theme-mode=dark] .mslx-page .instance-rail,[theme-mode=dark] .mslx-page .instance-panel,[theme-mode=dark] .mslx-page .single-panel,[theme-mode=dark] .mslx-page .file-column,[theme-mode=dark] .mslx-page .code-tools,[theme-mode=dark] .mslx-page .code-card,[theme-mode=dark] .mslx-page .directory-card,[theme-mode=dark] .mslx-page .modal,[theme-mode=dark] .mslx-page .guide-grid article,[theme-mode=dark] .mslx-page .source-card{background:#1b2230;border-color:#2c374a;box-shadow:none}[theme-mode=dark] .mslx-page .rail-title span{color:#e6edf6}[theme-mode=dark] .mslx-page .icon-button{background:#1b2230;border-color:#2c374a;color:#93a6bf}[theme-mode=dark] .mslx-page .instance-button{color:#dbe6f4}[theme-mode=dark] .mslx-page .instance-button:hover{background:#22304a}[theme-mode=dark] .mslx-page .instance-button.active{background:#1e2b40}[theme-mode=dark] .mslx-page .instance-button i{color:#6b7f96}[theme-mode=dark] .mslx-page .instance-head{border-bottom-color:#26313f}[theme-mode=dark] .mslx-page .head-line h2{color:#e6edf6}[theme-mode=dark] .mslx-page .instance-head p{color:#93a6bf}[theme-mode=dark] .mslx-page .release-badge strong{color:#e6edf6}[theme-mode=dark] .mslx-page .status-pill.stopped{background:#123528;color:#5fdc9f}[theme-mode=dark] .mslx-page .status-pill.running{background:#3a1b20;color:#ff8d96}[theme-mode=dark] .mslx-page .flow{background:#161d2a}[theme-mode=dark] .mslx-page .flow span{color:#8fa3bb}[theme-mode=dark] .mslx-page .flow span.done{color:#e6edf6}[theme-mode=dark] .mslx-page .flow span b{border-color:#2c374a;background:#1b2230;color:#8fa3bb}[theme-mode=dark] .mslx-page .flow i{background:#2c374a}[theme-mode=dark] .mslx-page .panel-tabs{border-bottom-color:#26313f}[theme-mode=dark] .mslx-page .panel-tabs button{color:#93a6bf}[theme-mode=dark] .mslx-page .form-grid input,[theme-mode=dark] .mslx-page .form-grid select,[theme-mode=dark] .mslx-page .list-tools input,[theme-mode=dark] .mslx-page .side-select,[theme-mode=dark] .mslx-page .code-tools input,[theme-mode=dark] .mslx-page .code-tools select,[theme-mode=dark] .mslx-page .modal input,[theme-mode=dark] .mslx-page .modal select{background:#141a24;border-color:#2c374a;color:#e6edf6}[theme-mode=dark] .mslx-page .form-grid input::placeholder,[theme-mode=dark] .mslx-page .list-tools input::placeholder,[theme-mode=dark] .mslx-page .modal input::placeholder,[theme-mode=dark] .mslx-page .code-tools input::placeholder{color:#5f7288}[theme-mode=dark] .mslx-page .action-row{color:#93a6bf}[theme-mode=dark] .mslx-page .unsaved{color:#ffb26b}[theme-mode=dark] .mslx-page .notice{background:#1e2b40;color:#9cc4ff;border-color:#2c374a}[theme-mode=dark] .mslx-page .notice.warning{background:#332c17;border-color:#4a4222;color:#ffd979}[theme-mode=dark] .mslx-page .file-summary{background:#161d2a;color:#93a6bf}[theme-mode=dark] .mslx-page .file-summary b{color:#e6edf6}[theme-mode=dark] .mslx-page .file-column>header{background:#182231;border-bottom-color:#26313f}[theme-mode=dark] .mslx-page .sync-column>header{background:#1e2b40}[theme-mode=dark] .mslx-page .sync-column>header>span{background:#22344f;color:#8dc0ff}[theme-mode=dark] .mslx-page .file-item{background:#1f2837;border-color:#2b3747}[theme-mode=dark] .mslx-page .file-item:hover{background:#243247;border-color:#3a4c63}[theme-mode=dark] .mslx-page .file-item.pending{background:#2e2a1c;border-color:#4a4222}[theme-mode=dark] .mslx-page .file-main strong{color:#e6edf6}[theme-mode=dark] .mslx-page .file-main small,[theme-mode=dark] .mslx-page .file-main p{color:#93a6bf}[theme-mode=dark] .mslx-page .pending-tag{background:#4a4222;color:#ffd979}[theme-mode=dark] .mslx-page .server-tag{background:#232f40;color:#9fb3c9}[theme-mode=dark] .mslx-page .list-tools button,[theme-mode=dark] .mslx-page .file-actions button,[theme-mode=dark] .mslx-page .move-back{background:#1b2230;border-color:#2c374a;color:#8dc0ff}[theme-mode=dark] .mslx-page .batch-bar{background:#1e2b40;border-color:#2c374a;color:#dbe6f4}[theme-mode=dark] .mslx-page .batch-bar button{background:#1b2230;border-color:#2c374a;color:#8dc0ff}[theme-mode=dark] .mslx-page .sticky-actions{background:linear-gradient(180deg,#141a248c,#141a24);border-color:#2c374a;box-shadow:0 8px 24px #00000073}[theme-mode=dark] .mslx-page .directory-card.active{background:#1e2b40;border-color:#2f6fd0}[theme-mode=dark] .mslx-page .directory-icon{background:#141a24;color:#93a6bf}[theme-mode=dark] .mslx-page .directory-card.active .directory-icon{background:#22304a;color:#6fb0ff;box-shadow:none}[theme-mode=dark] .mslx-page .directory-title strong{color:#e6edf6}[theme-mode=dark] .mslx-page .directory-description,[theme-mode=dark] .mslx-page .directory-files{color:#93a6bf}[theme-mode=dark] .mslx-page .directory-state{background:#141a24;color:#93a6bf}[theme-mode=dark] .mslx-page .directory-card.active .directory-state{background:#22304a;color:#6fb0ff}[theme-mode=dark] .mslx-page .directory-hint{background:#161d2a;border-color:#2c374a}[theme-mode=dark] .mslx-page .directory-hint p,[theme-mode=dark] .mslx-page .directory-hint>span{color:#93a6bf}[theme-mode=dark] .mslx-page .directory-total strong{color:#6fb0ff}[theme-mode=dark] .mslx-page .code-tools span{color:#93a6bf}[theme-mode=dark] .mslx-page .code-card .code-icon{background:#22304a;color:#6fb0ff}[theme-mode=dark] .mslx-page .code-name strong{color:#e6edf6}[theme-mode=dark] .mslx-page .code-name .enabled{background:#123528;color:#5fdc9f}[theme-mode=dark] .mslx-page .code-name .disabled{background:#2a3242;color:#93a6bf}[theme-mode=dark] .mslx-page .code-card p{color:#93a6bf}[theme-mode=dark] .mslx-page .code-card small{color:#6b7f96}[theme-mode=dark] .mslx-page .edit-button{background:#1e2b40;border-color:#2c374a;color:#6fb0ff}[theme-mode=dark] .mslx-page .danger-button{background:#33202a;border-color:#5a3040;color:#ff8d96}[theme-mode=dark] .mslx-page .delete-button{background:#1b2230;border-color:#2c374a;color:#9fb3c9}[theme-mode=dark] .mslx-page .guide-grid article{background:linear-gradient(145deg,#1b2230,#161d2a)}[theme-mode=dark] .mslx-page .guide-grid h3{color:#e6edf6}[theme-mode=dark] .mslx-page .guide-grid p{color:#93a6bf}[theme-mode=dark] .mslx-page .source-card{background:linear-gradient(120deg,#1b2230,#182b44)}[theme-mode=dark] .mslx-page .source-card span,[theme-mode=dark] .mslx-page .source-card small{color:#93a6bf}[theme-mode=dark] .mslx-page .source-card strong{color:#e6edf6}[theme-mode=dark] .mslx-page .source-card .button.primary{background:#2f6fd0;color:#fff}[theme-mode=dark] .mslx-page .modal-backdrop{background:#060a10a8}[theme-mode=dark] .mslx-page .modal h2{color:#e6edf6}[theme-mode=dark] .mslx-page .modal p,[theme-mode=dark] .mslx-page .modal-close{color:#93a6bf}[theme-mode=dark] .mslx-page .modal .check span{color:#dbe6f4}[theme-mode=dark] .mslx-page .raw-code{background:#22304a;border-color:#3a4c63;color:#cfe2ff}[theme-mode=dark] .mslx-page .success-modal .success-mark{background:#2f6fd0;color:#fff}[theme-mode=dark] .mslx-page .empty{color:#93a6bf}[theme-mode=dark] .mslx-page .empty.large{border-color:#2c374a}.qq-state[data-v-e13089ae]{font-size:18px!important}.qq-state.ok[data-v-e13089ae]{color:#22a06b}.player-chips[data-v-e13089ae]{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.chip[data-v-e13089ae]{padding:6px 11px;border:1px solid var(--line);border-radius:999px;background:var(--page);color:var(--text);font-size:12px;cursor:pointer}.chip[data-v-e13089ae]:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-light)}.chip.wide[data-v-e13089ae]{border-radius:10px}.chip em[data-v-e13089ae]{margin-left:6px;color:var(--muted);font-style:normal;font-size:11px}.muted-line[data-v-e13089ae]{color:var(--muted);font-size:12px}.section-gap[data-v-e13089ae]{margin-top:24px}.section-gap-sm[data-v-e13089ae]{margin-top:14px}.flat-input[data-v-e13089ae]{flex:1;height:38px;padding:0 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text)}.log-box[data-v-e13089ae]{margin-top:10px;max-height:250px;overflow:auto;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--page)}.log-box.inline[data-v-e13089ae]{max-height:200px;padding:0;border:0;background:transparent}.log-line[data-v-e13089ae]{display:flex;gap:9px;padding:3px 0;font-size:12px;line-height:1.5}.log-time[data-v-e13089ae]{flex:0 0 62px;color:var(--muted);font-family:ui-monospace,monospace;font-size:11px}.log-msg[data-v-e13089ae]{flex:1;white-space:pre-wrap;word-break:break-all}.log-msg.warn[data-v-e13089ae]{color:#e37318}.log-msg.error[data-v-e13089ae]{color:#c62f3a}.log-msg.debug[data-v-e13089ae]{color:var(--muted)}.check-grid[data-v-e13089ae]{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.check[data-v-e13089ae]{display:flex;gap:8px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--page);font-size:13px;cursor:pointer}.check input[data-v-e13089ae],.inline-check input[data-v-e13089ae]{width:16px;height:16px;margin:0;accent-color:var(--brand)}.inline-check[data-v-e13089ae]{display:inline-flex;gap:7px;align-items:center;margin-left:12px;color:var(--muted);font-size:12px}.recent-row[data-v-e13089ae]{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.custom-list[data-v-e13089ae]{display:flex;flex-direction:column;gap:8px;margin-top:14px}.custom-item[data-v-e13089ae]{display:grid;grid-template-columns:200px 1fr auto;gap:9px;align-items:center}.custom-item input[data-v-e13089ae]{height:36px;padding:0 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text)}.add-server[data-v-e13089ae]{width:100%;margin-top:10px}.content-card.inner[data-v-e13089ae]{padding:20px 0 0}textarea[data-v-e13089ae]{padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);font:inherit;font-size:13px;resize:vertical}.span-2[data-v-e13089ae]{grid-column:1 / -1}input[disabled][data-v-e13089ae]{opacity:.65}@media(max-width:760px){.mslx-page.qq-page[data-v-e13089ae]{padding:10px 10px 26px}.metrics[data-v-e13089ae]{grid-template-columns:1fr 1fr;gap:9px}.metrics article[data-v-e13089ae]{padding:13px 14px}.metrics strong[data-v-e13089ae]{font-size:21px}.qq-state[data-v-e13089ae]{font-size:15px!important;line-height:1.4}.section-tabs[data-v-e13089ae]{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.section-tabs button[data-v-e13089ae]{flex:0 0 auto;padding:9px 13px}.workspace[data-v-e13089ae]{grid-template-columns:1fr;gap:10px}.instance-rail[data-v-e13089ae]{display:flex;flex-direction:row;gap:7px;overflow-x:auto;padding:9px}.rail-title[data-v-e13089ae]{min-width:120px;padding:4px 6px}.instance-button[data-v-e13089ae]{min-width:178px;padding:10px}.add-server[data-v-e13089ae]{min-width:132px;width:auto;margin-top:0;align-self:center}.instance-head[data-v-e13089ae]{padding:15px 16px;gap:10px}.head-line h2[data-v-e13089ae]{font-size:18px}.instance-head p[data-v-e13089ae]{max-width:100%;font-size:11px}.panel-tabs[data-v-e13089ae]{overflow-x:auto;padding:0;-webkit-overflow-scrolling:touch}.panel-tabs button[data-v-e13089ae]{padding:13px 12px;font-size:13px;white-space:nowrap}.content-card[data-v-e13089ae],.files-section[data-v-e13089ae]{padding:15px}.single-panel[data-v-e13089ae]{padding:16px}.form-grid[data-v-e13089ae]{grid-template-columns:1fr;gap:12px;margin-top:14px}.check-grid[data-v-e13089ae]{grid-template-columns:1fr 1fr;gap:8px}.custom-item[data-v-e13089ae]{grid-template-columns:1fr}.action-row[data-v-e13089ae]{flex-direction:column;align-items:stretch;gap:9px;margin-top:14px}.action-row>div[data-v-e13089ae]{display:flex;flex-wrap:wrap;gap:8px}.action-row>div .button[data-v-e13089ae]{flex:1 1 calc(50% - 8px);min-height:42px;padding:0 10px}.action-row>.button[data-v-e13089ae]{width:100%;min-height:42px}.inline-check[data-v-e13089ae]{margin:0 10px 6px 0;min-height:28px}.flat-input[data-v-e13089ae]{width:100%;flex:1 1 100%}.add-server[data-v-e13089ae]{width:100%}.log-box[data-v-e13089ae]{max-height:210px;padding:8px 10px}.log-time[data-v-e13089ae]{flex-basis:52px;font-size:10px}.log-line[data-v-e13089ae]{font-size:11px}.chip[data-v-e13089ae]{padding:8px 12px}.recent-row[data-v-e13089ae]{gap:7px}.code-grid[data-v-e13089ae]{grid-template-columns:1fr}.code-card[data-v-e13089ae]{grid-template-columns:34px 1fr;row-gap:8px}.code-card .code-actions[data-v-e13089ae]{grid-column:2;justify-self:start}.code-actions .danger-button[data-v-e13089ae]{min-height:34px}.guide-grid[data-v-e13089ae]{grid-template-columns:1fr}.source-card[data-v-e13089ae]{flex-direction:column;align-items:flex-start;gap:12px}.source-card .button[data-v-e13089ae]{width:100%}input[data-v-e13089ae],select[data-v-e13089ae],textarea[data-v-e13089ae],.flat-input[data-v-e13089ae]{font-size:16px}.form-grid input[data-v-e13089ae],.form-grid select[data-v-e13089ae]{height:42px}.button[data-v-e13089ae]{min-height:40px}}@media(max-width:420px){.metrics[data-v-e13089ae]{grid-template-columns:1fr 1fr}.check-grid[data-v-e13089ae]{grid-template-columns:1fr}.action-row>div .button[data-v-e13089ae]{flex:1 1 100%}}.inline[data-v-e13089ae]{display:inline}.b[data-v-e13089ae]{border-width:1px}.tab[data-v-e13089ae]{-moz-tab-size:4;-o-tab-size:4;tab-size:4}')),document.head.appendChild(a)}}catch(e){console.error("vite-plugin-css-injected-by-js",e)}})();
-function we(N) {
+(function(){"use strict";try{if(typeof document<"u"){var a=document.createElement("style");a.appendChild(document.createTextNode('.modal .field>span[data-v-d387b621]{display:block;margin-bottom:7px;font-size:12px;font-weight:650}.modal .check[data-v-d387b621]{display:flex;gap:9px;align-items:center;margin:0 0 8px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--surface);cursor:pointer;font-size:13px;font-weight:500}.modal .check[data-v-d387b621]:hover{border-color:color-mix(in srgb,var(--brand) 42%,var(--line))}.modal .check input[data-v-d387b621]{flex:0 0 16px;width:16px;height:16px;margin:0;padding:0;border-radius:4px;accent-color:var(--brand)}.modal .check span[data-v-d387b621]{display:inline;margin:0;font-size:13px;font-weight:500}.modal .check-list[data-v-d387b621]{margin-top:2px;max-height:240px;overflow:auto;padding-right:2px}.modal .check-list .hint[data-v-d387b621]{margin:6px 0 0;color:var(--muted);font-size:11px}.code-actions[data-v-d387b621]{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.edit-button[data-v-d387b621]{padding:6px 10px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--text);font-size:12px;cursor:pointer}.edit-button[data-v-d387b621]:hover{border-color:var(--brand);color:var(--brand)}.mslx-page[data-v-d387b621]{--brand:#2a6fd6;--brand-light:#e3f1ff;--surface:#ffffff;--page:#f7fbff;--text:#14304d;--muted:#5f7c99;--line:#c9dff5;min-height:100%;padding:22px;color:var(--text);background:linear-gradient(180deg,#eef7ff,#f7fbff 320px)}button[data-v-d387b621],input[data-v-d387b621],select[data-v-d387b621]{font:inherit}.hero[data-v-d387b621]{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:28px 30px;border:1px solid rgba(91,91,214,.16);border-radius:20px;background:linear-gradient(125deg,var(--surface),var(--brand-light));box-shadow:0 12px 38px #28305a12}.eyebrow[data-v-d387b621]{color:var(--brand);font-size:11px;font-weight:800;letter-spacing:.16em}.hero h1[data-v-d387b621],.page-heading h2[data-v-d387b621]{margin:7px 0 6px;font-size:26px;line-height:1.2}.hero p[data-v-d387b621],.page-heading p[data-v-d387b621]{margin:0;color:var(--muted)}.hero-actions[data-v-d387b621]{display:flex;gap:10px;flex-shrink:0}.button[data-v-d387b621]{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 17px;border:1px solid transparent;border-radius:9px;font-weight:650;text-decoration:none;cursor:pointer;transition:.18s}.button[data-v-d387b621]:disabled{opacity:.45;cursor:not-allowed}.button.primary[data-v-d387b621]{color:#fff;background:var(--brand);box-shadow:0 6px 15px #5b5bd633}.button.primary[data-v-d387b621]:hover:not(:disabled){filter:brightness(1.06);transform:translateY(-1px)}.button.ghost[data-v-d387b621]{color:var(--text);border-color:var(--line);background:var(--surface)}.metrics[data-v-d387b621]{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:15px 0}.metrics article[data-v-d387b621]{position:relative;padding:17px 19px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}.metrics article[data-v-d387b621]:after{content:"";position:absolute;right:-12px;bottom:-22px;width:60px;height:60px;border-radius:50%;background:var(--brand-light)}.metrics span[data-v-d387b621],.metrics small[data-v-d387b621]{display:block;color:var(--muted);font-size:12px}.metrics strong[data-v-d387b621]{display:block;margin:4px 0 2px;font-size:25px}.metrics .warning strong[data-v-d387b621]{color:#e37318}.section-tabs[data-v-d387b621]{display:flex;gap:5px;width:max-content;padding:4px;border:1px solid var(--line);border-radius:11px;background:var(--surface)}.section-tabs button[data-v-d387b621],.panel-tabs button[data-v-d387b621]{border:0;color:var(--muted);background:transparent;cursor:pointer}.section-tabs button[data-v-d387b621]{padding:9px 15px;border-radius:8px}.section-tabs button.active[data-v-d387b621]{color:var(--brand);background:var(--brand-light);font-weight:700}.section-tabs b[data-v-d387b621]{padding:1px 6px;border-radius:10px;background:#5b5bd61f;font-size:11px}.workspace[data-v-d387b621]{display:grid;grid-template-columns:238px minmax(0,1fr);gap:14px;margin-top:14px}.instance-rail[data-v-d387b621],.instance-panel[data-v-d387b621],.single-panel[data-v-d387b621]{border:1px solid var(--line);border-radius:16px;background:var(--surface)}.instance-rail[data-v-d387b621]{align-self:start;padding:10px}.rail-title[data-v-d387b621]{display:flex;justify-content:space-between;align-items:center;padding:7px 8px 12px}.rail-title span[data-v-d387b621],.rail-title small[data-v-d387b621]{display:block}.rail-title span[data-v-d387b621]{font-weight:750}.rail-title small[data-v-d387b621]{margin-top:2px;color:var(--muted);font-size:11px}.icon-button[data-v-d387b621]{width:31px;height:31px;border:1px solid var(--line);border-radius:8px;color:var(--muted);background:transparent;cursor:pointer}.instance-button[data-v-d387b621]{display:grid;grid-template-columns:9px 1fr 12px;gap:10px;align-items:center;width:100%;padding:12px 10px;border:0;border-radius:10px;text-align:left;color:var(--text);background:transparent;cursor:pointer}.instance-button[data-v-d387b621]:hover{background:var(--page)}.instance-button.active[data-v-d387b621]{background:var(--brand-light)}.instance-button span strong[data-v-d387b621],.instance-button span small[data-v-d387b621]{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.instance-button span small[data-v-d387b621]{margin-top:3px;color:var(--muted);font-size:11px}.instance-button i[data-v-d387b621]{color:var(--muted);font-style:normal}.status-dot[data-v-d387b621]{width:8px;height:8px;border-radius:50%}.status-dot.stopped[data-v-d387b621]{background:#22a06b;box-shadow:0 0 0 3px #22a06b1f}.status-dot.running[data-v-d387b621]{background:#e34d59;box-shadow:0 0 0 3px #e34d591f}.instance-panel[data-v-d387b621]{min-width:0;overflow:hidden}.instance-head[data-v-d387b621]{display:flex;justify-content:space-between;align-items:center;padding:20px 23px;border-bottom:1px solid var(--line)}.head-line[data-v-d387b621]{display:flex;gap:10px;align-items:center}.head-line h2[data-v-d387b621]{margin:0;font-size:21px}.instance-head p[data-v-d387b621]{max-width:600px;margin:5px 0 0;overflow:hidden;color:var(--muted);font-size:12px;text-overflow:ellipsis;white-space:nowrap}.status-pill[data-v-d387b621]{padding:3px 8px;border-radius:20px;font-size:11px}.status-pill.stopped[data-v-d387b621]{color:#087a50;background:#e7f7f1}.status-pill.running[data-v-d387b621]{color:#b4232e;background:#fff0f1}.release-badge[data-v-d387b621]{text-align:right}.release-badge small[data-v-d387b621],.release-badge strong[data-v-d387b621]{display:block}.release-badge small[data-v-d387b621]{color:var(--muted);font-size:11px}.release-badge strong[data-v-d387b621]{margin-top:4px;font-family:ui-monospace,monospace;font-size:13px}.flow[data-v-d387b621]{display:flex;align-items:center;padding:16px 23px;background:var(--page)}.flow span[data-v-d387b621]{display:flex;gap:7px;align-items:center;color:var(--muted);font-size:12px;white-space:nowrap}.flow span b[data-v-d387b621]{display:grid;width:22px;height:22px;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--surface);font-size:11px}.flow span.done[data-v-d387b621]{color:var(--text)}.flow span.done b[data-v-d387b621]{border-color:var(--brand);color:#fff;background:var(--brand)}.flow i[data-v-d387b621]{flex:1;height:1px;margin:0 9px;background:var(--line)}.panel-tabs[data-v-d387b621]{display:flex;padding:0 22px;border-bottom:1px solid var(--line)}.panel-tabs button[data-v-d387b621]{position:relative;padding:15px 17px}.panel-tabs button.active[data-v-d387b621]{color:var(--brand);font-weight:700}.panel-tabs button.active[data-v-d387b621]:after{content:"";position:absolute;right:15px;bottom:-1px;left:15px;height:2px;background:var(--brand)}.panel-tabs em[data-v-d387b621]{margin-left:4px;padding:1px 5px;border-radius:9px;color:#fff;background:#e37318;font-size:10px;font-style:normal}.content-card[data-v-d387b621],.files-section[data-v-d387b621]{padding:22px}.card-heading[data-v-d387b621],.scan-toolbar[data-v-d387b621],.page-heading[data-v-d387b621]{display:flex;justify-content:space-between;gap:18px;align-items:center}.card-heading h3[data-v-d387b621],.scan-toolbar h3[data-v-d387b621]{margin:0 0 4px;font-size:16px}.card-heading p[data-v-d387b621],.scan-toolbar p[data-v-d387b621]{margin:0;color:var(--muted);font-size:12px}.form-grid[data-v-d387b621]{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}.form-grid label>span[data-v-d387b621],.modal label>span[data-v-d387b621]{display:block;margin-bottom:7px;font-size:12px;font-weight:650}.form-grid input[data-v-d387b621],.form-grid select[data-v-d387b621],.modal input[data-v-d387b621],.modal select[data-v-d387b621],.code-tools input[data-v-d387b621],.code-tools select[data-v-d387b621],.list-tools input[data-v-d387b621],.side-select[data-v-d387b621]{width:100%;height:38px;padding:0 11px;border:1px solid var(--line);border-radius:8px;outline:none;color:var(--text);background:var(--surface)}.form-grid input[data-v-d387b621]:focus,.form-grid select[data-v-d387b621]:focus,.modal input[data-v-d387b621]:focus,.modal select[data-v-d387b621]:focus,.list-tools input[data-v-d387b621]:focus{border-color:var(--brand);box-shadow:0 0 0 3px #5b5bd61a}.directory-overview[data-v-d387b621]{display:flex;justify-content:space-between;gap:24px;align-items:flex-end}.directory-overview h3[data-v-d387b621]{margin:7px 0 5px;font-size:18px}.directory-overview p[data-v-d387b621]{max-width:720px;margin:0;color:var(--muted);font-size:12px;line-height:1.7}.directory-total[data-v-d387b621]{display:flex;gap:6px;align-items:baseline;white-space:nowrap}.directory-total strong[data-v-d387b621]{color:var(--brand);font-size:32px}.directory-total span[data-v-d387b621]{color:var(--muted);font-size:12px}.directory-grid[data-v-d387b621]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}.directory-card[data-v-d387b621]{position:relative;display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:13px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:13px;background:color-mix(in srgb,var(--surface) 94%,transparent);cursor:pointer;transition:.18s}.directory-card[data-v-d387b621]:hover{border-color:color-mix(in srgb,var(--brand) 42%,var(--line));transform:translateY(-1px)}.directory-card.active[data-v-d387b621]{border-color:color-mix(in srgb,var(--brand) 55%,var(--line));background:color-mix(in srgb,var(--brand-light) 72%,var(--surface))}.directory-card input[data-v-d387b621]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.directory-icon[data-v-d387b621]{display:grid;width:46px;height:46px;place-items:center;border-radius:12px;color:var(--muted);background:var(--page);font-weight:800}.directory-card.active .directory-icon[data-v-d387b621]{color:var(--brand);background:var(--surface);box-shadow:0 5px 14px #5b5bd61a}.directory-content[data-v-d387b621],.directory-title[data-v-d387b621],.directory-description[data-v-d387b621],.directory-files[data-v-d387b621]{display:block}.directory-title[data-v-d387b621]{display:flex;gap:8px;align-items:center}.directory-title strong[data-v-d387b621]{font-size:14px}.directory-title code[data-v-d387b621],.directory-hint code[data-v-d387b621]{padding:2px 6px;border-radius:5px;color:var(--brand);background:#5b5bd617;font-size:10px}.directory-description[data-v-d387b621]{margin-top:5px;color:var(--muted);font-size:11px}.directory-files[data-v-d387b621]{margin-top:7px;color:var(--muted);font-size:10px}.directory-state[data-v-d387b621]{padding:5px 8px;border-radius:7px;color:var(--muted);background:var(--page);font-size:10px;white-space:nowrap}.directory-card.active .directory-state[data-v-d387b621]{color:var(--brand);background:var(--surface);font-weight:700}.directory-hint[data-v-d387b621]{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:14px;padding:14px 16px;border:1px dashed var(--line);border-radius:11px;background:var(--page)}.directory-hint strong[data-v-d387b621],.directory-hint p[data-v-d387b621]{display:inline}.directory-hint p[data-v-d387b621],.directory-hint>span[data-v-d387b621]{margin:0;color:var(--muted);font-size:11px}.directory-hint>span[data-v-d387b621]{white-space:nowrap}.directory-actions[data-v-d387b621]{padding-top:2px}.action-row[data-v-d387b621],.sticky-actions[data-v-d387b621]{display:flex;justify-content:space-between;align-items:center;margin-top:18px;color:var(--muted);font-size:12px}.action-row>div[data-v-d387b621],.scan-toolbar>div[data-v-d387b621]:last-child,.sticky-actions>div[data-v-d387b621]{display:flex;gap:9px}.unsaved[data-v-d387b621]{color:#d46b08}.notice[data-v-d387b621]{margin-top:14px;padding:11px 13px;border-radius:8px;font-size:12px}.notice.warning[data-v-d387b621]{color:#9a5700;background:#fff5e5}.file-summary[data-v-d387b621]{display:flex;gap:18px;align-items:center;margin:15px 0;padding:11px 14px;border-radius:10px;color:var(--muted);background:var(--page);font-size:12px}.file-summary b[data-v-d387b621]{color:var(--text)}.file-summary .danger[data-v-d387b621]{color:#c33}.split-lists[data-v-d387b621]{display:grid;grid-template-columns:1fr 1fr;gap:13px}.file-column[data-v-d387b621]{min-width:0;border:1px solid var(--line);border-radius:13px;overflow:hidden}.file-column>header[data-v-d387b621]{display:flex;justify-content:space-between;align-items:center;padding:14px 15px}.file-column>header h3[data-v-d387b621]{margin:0 0 3px;font-size:14px}.file-column>header p[data-v-d387b621]{margin:0;color:var(--muted);font-size:11px}.file-column>header>span[data-v-d387b621]{display:grid;width:29px;height:29px;place-items:center;border-radius:8px;font-weight:750}.server-column>header[data-v-d387b621]{background:#f7f8fa}.server-column>header>span[data-v-d387b621]{color:#53606f;background:#e9edf2}.sync-column>header[data-v-d387b621]{background:var(--brand-light)}.sync-column>header>span[data-v-d387b621]{color:var(--brand);background:#5b5bd61f}.list-tools[data-v-d387b621]{display:flex;gap:7px;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.list-tools input[data-v-d387b621]{height:33px}.list-tools button[data-v-d387b621],.batch-bar button[data-v-d387b621]{border:1px solid var(--line);border-radius:7px;color:var(--text);background:var(--surface);white-space:nowrap;cursor:pointer;font-size:11px}.batch-bar[data-v-d387b621]{display:flex;gap:5px;align-items:center;padding:8px 10px;color:var(--brand);background:var(--brand-light);font-size:11px}.batch-bar b[data-v-d387b621]{margin-right:auto}.batch-bar button[data-v-d387b621]{padding:5px 7px}.file-list[data-v-d387b621]{max-height:520px;overflow:auto}.file-item[data-v-d387b621]{display:flex;gap:9px;align-items:center;padding:10px;border-bottom:1px solid var(--line)}.file-item[data-v-d387b621]:last-child{border-bottom:0}.file-item[data-v-d387b621]:hover{background:var(--page)}.file-item.pending[data-v-d387b621]{background:#fffaf1}.file-main[data-v-d387b621]{min-width:0;flex:1}.file-main strong[data-v-d387b621],.file-main small[data-v-d387b621]{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.file-main strong[data-v-d387b621]{font-size:12px}.file-main small[data-v-d387b621],.file-main p[data-v-d387b621]{color:var(--muted);font-size:10px}.file-main p[data-v-d387b621]{margin:3px 0 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.file-actions[data-v-d387b621]{display:flex;gap:5px;align-items:center}.file-actions span[data-v-d387b621]{padding:3px 6px;border-radius:5px;font-size:10px;white-space:nowrap}.server-tag[data-v-d387b621]{color:#53606f;background:#e9edf2}.pending-tag[data-v-d387b621]{color:#a15c00;background:#fff0d5}.file-actions button[data-v-d387b621],.move-back[data-v-d387b621]{width:27px;height:27px;border:1px solid var(--line);border-radius:6px;color:var(--brand);background:var(--surface);cursor:pointer}.move-back[data-v-d387b621]{flex:0 0 auto}.side-select[data-v-d387b621]{width:105px;height:29px;padding:0 5px;font-size:10px}.sticky-actions[data-v-d387b621]{position:sticky;bottom:0;padding:13px 14px;border:1px solid var(--line);border-radius:11px;background:color-mix(in srgb,var(--surface) 92%,transparent);box-shadow:0 8px 24px #1e28461a;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}.single-panel[data-v-d387b621]{margin-top:14px;padding:24px}.page-heading h2[data-v-d387b621]{font-size:23px}.code-tools[data-v-d387b621]{display:grid;grid-template-columns:220px 1fr auto;gap:10px;align-items:center;margin:20px 0 13px;padding:12px;border-radius:11px;background:var(--page)}.code-tools input[data-v-d387b621],.code-tools select[data-v-d387b621]{height:36px}.code-tools span[data-v-d387b621]{color:var(--muted);font-size:12px}.code-grid[data-v-d387b621]{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.code-card[data-v-d387b621]{display:grid;grid-template-columns:38px 1fr auto;gap:12px;align-items:center;padding:15px;border:1px solid var(--line);border-radius:12px}.code-card.revoked[data-v-d387b621]{opacity:.72}.code-icon[data-v-d387b621]{display:grid;width:38px;height:38px;place-items:center;border-radius:10px;color:var(--brand);background:var(--brand-light);font-weight:800}.code-name[data-v-d387b621]{display:flex;gap:8px;align-items:center}.code-name span[data-v-d387b621]{padding:2px 6px;border-radius:8px;font-size:10px}.code-name .enabled[data-v-d387b621]{color:#087a50;background:#e7f7f1}.code-name .disabled[data-v-d387b621]{color:#777;background:#eee}.code-card p[data-v-d387b621],.code-card small[data-v-d387b621]{margin:3px 0 0;color:var(--muted);font-size:11px}.danger-button[data-v-d387b621],.delete-button[data-v-d387b621]{padding:6px 9px;border:1px solid #f1b6ba;border-radius:7px;color:#c62f3a;background:#fff7f7;cursor:pointer}.delete-button[data-v-d387b621]{border-color:#d8dce3;color:#596273;background:var(--surface)}.guide-grid[data-v-d387b621]{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.guide-grid article[data-v-d387b621]{padding:19px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,var(--surface),var(--page))}.guide-grid b[data-v-d387b621]{color:var(--brand);font-size:12px}.guide-grid h3[data-v-d387b621]{margin:18px 0 7px;font-size:15px}.guide-grid p[data-v-d387b621]{margin:0;color:var(--muted);font-size:12px;line-height:1.7}.source-card[data-v-d387b621]{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding:18px 20px;border-radius:13px;color:#fff;background:linear-gradient(120deg,#4343ad,#6c63e8)}.source-card span[data-v-d387b621],.source-card strong[data-v-d387b621],.source-card small[data-v-d387b621]{display:block}.source-card span[data-v-d387b621],.source-card small[data-v-d387b621]{opacity:.75;font-size:11px}.source-card strong[data-v-d387b621]{margin:5px 0;font-family:ui-monospace,monospace}.source-card .button.primary[data-v-d387b621]{color:var(--brand);background:#fff}.empty[data-v-d387b621]{text-align:center;color:var(--muted)}.empty.compact[data-v-d387b621]{padding:18px;font-size:12px}.empty.large[data-v-d387b621]{padding:50px 20px;border:1px dashed var(--line);border-radius:12px}.empty.large>div[data-v-d387b621]{font-size:27px}.empty.large h3[data-v-d387b621]{margin:8px 0 5px;color:var(--text)}.empty.large p[data-v-d387b621]{margin:0 0 14px}.empty.full[data-v-d387b621]{grid-column:1/-1}.modal-backdrop[data-v-d387b621]{position:fixed;z-index:9999;inset:0;display:grid;place-items:center;padding:20px;background:#0e142185;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}.modal[data-v-d387b621]{position:relative;width:min(430px,100%);padding:25px;border-radius:16px;background:var(--surface);box-shadow:0 25px 70px #00000040}.modal h2[data-v-d387b621]{margin:8px 0 6px}.modal>p[data-v-d387b621]{margin:0 0 18px;color:var(--muted);font-size:12px}.modal label[data-v-d387b621]{display:block;margin-top:13px}.modal-close[data-v-d387b621]{position:absolute;top:13px;right:13px;width:30px;height:30px;border:0;border-radius:8px;color:var(--muted);background:var(--page);cursor:pointer}.modal-actions[data-v-d387b621]{display:flex;justify-content:flex-end;gap:8px;margin-top:21px}.success-modal[data-v-d387b621]{text-align:center}.success-mark[data-v-d387b621]{display:grid;width:48px;height:48px;margin:0 auto 10px;place-items:center;border-radius:50%;color:#fff;background:#22a06b;font-size:22px}.raw-code[data-v-d387b621]{padding:14px;border:1px dashed var(--brand);border-radius:9px;overflow-wrap:anywhere;color:var(--brand);background:var(--brand-light);font-family:ui-monospace,monospace}.success-modal .modal-actions[data-v-d387b621]{justify-content:center}@media(max-width:1100px){.metrics[data-v-d387b621]{grid-template-columns:repeat(2,1fr)}.split-lists[data-v-d387b621],.directory-grid[data-v-d387b621]{grid-template-columns:1fr}.guide-grid[data-v-d387b621]{grid-template-columns:repeat(2,1fr)}}@media(max-width:760px){.mslx-page[data-v-d387b621]{padding:12px}.hero[data-v-d387b621],.page-heading[data-v-d387b621],.scan-toolbar[data-v-d387b621],.source-card[data-v-d387b621],.directory-overview[data-v-d387b621],.directory-hint[data-v-d387b621]{align-items:flex-start;flex-direction:column}.hero-actions[data-v-d387b621]{width:100%}.hero-actions .button[data-v-d387b621]{flex:1}.workspace[data-v-d387b621]{grid-template-columns:1fr}.instance-rail[data-v-d387b621]{display:flex;gap:7px;overflow:auto}.rail-title[data-v-d387b621]{min-width:135px}.instance-button[data-v-d387b621]{min-width:170px}.metrics[data-v-d387b621]{grid-template-columns:1fr 1fr}.flow[data-v-d387b621]{overflow:auto}.form-grid[data-v-d387b621],.code-grid[data-v-d387b621],.guide-grid[data-v-d387b621],.code-tools[data-v-d387b621]{grid-template-columns:1fr}.instance-head[data-v-d387b621]{align-items:flex-start;flex-direction:column;gap:12px}.release-badge[data-v-d387b621]{text-align:left}.file-summary[data-v-d387b621]{align-items:flex-start;flex-direction:column;gap:5px}.sticky-actions[data-v-d387b621]{align-items:flex-start;flex-direction:column;gap:10px}.panel-tabs[data-v-d387b621]{overflow:auto}.panel-tabs button[data-v-d387b621]{white-space:nowrap}.directory-card[data-v-d387b621]{grid-template-columns:40px minmax(0,1fr)}.directory-icon[data-v-d387b621]{width:40px;height:40px}.directory-state[data-v-d387b621]{grid-column:2;justify-self:start}}.modal .check[data-v-d387b621]{display:flex;flex-direction:row;justify-content:flex-start;align-items:center;gap:9px}.modal .check input[data-v-d387b621]{order:0;flex:0 0 16px;width:16px;height:16px;min-width:16px;margin:0;padding:0}.modal .check span[data-v-d387b621]{order:1;flex:1 1 auto;text-align:left;margin:0}.hero[data-v-d387b621]{position:relative;overflow:hidden;border:0;border-radius:18px;padding:32px 34px;background:linear-gradient(125deg,#eef7ff,#fff 58%,#e3f1ff);box-shadow:0 12px 32px #14304d12}.hero[data-v-d387b621]:before{content:"";position:absolute;right:-80px;top:-110px;width:330px;height:330px;border-radius:50%;background:#d8ebff;opacity:.75}.hero[data-v-d387b621]:after{content:"";position:absolute;right:70px;bottom:-140px;width:250px;height:250px;border-radius:50%;background:#e8f3ff}.hero>div[data-v-d387b621]{position:relative;z-index:1}.hero h1[data-v-d387b621]{color:#14304d;font-size:28px;font-weight:800;letter-spacing:.01em}.hero p[data-v-d387b621]{color:#5f7c99}.eyebrow[data-v-d387b621]{color:#2a6fd6;letter-spacing:.15em}.button[data-v-d387b621]{border-radius:10px}.button.primary[data-v-d387b621]{background:#2a6fd6;box-shadow:0 8px 18px #2a6fd638}.button.ghost[data-v-d387b621]{border-color:#c9dff5;background:#fff;color:#14304d}.button.ghost[data-v-d387b621]:hover:not(:disabled){border-color:#2a6fd6;color:#2a6fd6}.metrics article[data-v-d387b621]{border-radius:14px;border-color:#dcebfb;background:#fff;box-shadow:0 6px 18px #14304d0a}.metrics article[data-v-d387b621]:after{background:#eaf4ff}.metrics strong[data-v-d387b621]{color:#14304d}.section-tabs[data-v-d387b621]{border-radius:12px;border-color:#dcebfb}.section-tabs button.active[data-v-d387b621],.panel-tabs button.active[data-v-d387b621]{color:#2a6fd6;background:#e3f1ff;font-weight:700}.section-tabs b[data-v-d387b621]{background:#e3f1ff;color:#2a6fd6}.page-heading h2[data-v-d387b621],.card-heading h3[data-v-d387b621],.scan-toolbar h3[data-v-d387b621]{color:#14304d}.page-heading>div>h2[data-v-d387b621]{position:relative;padding-left:14px}.page-heading>div>h2[data-v-d387b621]:before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:2px;background:#2a6fd6}.design-card[data-v-d387b621]{border-color:#dcebfb;box-shadow:0 6px 18px #14304d0a}.file-column[data-v-d387b621]{background:#fff;border-radius:14px}.file-column>header[data-v-d387b621]{padding-bottom:10px;border-bottom:1px solid #e5f0fb}.file-column>header h3[data-v-d387b621]{color:#14304d}.file-item[data-v-d387b621]{border:1px solid #dcebfb;border-radius:11px;background:#f2f8ff;transition:.16s}.file-item[data-v-d387b621]:hover{border-color:#a9bfd4;background:#e3f1ff}.file-item.pending[data-v-d387b621]{background:#fff8e3;border-color:#ffe9a8}.file-main strong[data-v-d387b621]{color:#14304d}.file-main small[data-v-d387b621],.file-main p[data-v-d387b621]{color:#5f7c99}.pending-tag[data-v-d387b621]{color:#8a5b00;background:#ffefb0}.server-tag[data-v-d387b621]{color:#5f7c99;background:#e8f1fa}.list-tools input[data-v-d387b621],.code-tools input[data-v-d387b621],.code-tools select[data-v-d387b621],.modal input[data-v-d387b621],.modal select[data-v-d387b621],.side-select[data-v-d387b621],.form-grid input[data-v-d387b621],.form-grid select[data-v-d387b621]{border-color:#c9dff5;background:#fff}.list-tools button[data-v-d387b621]{color:#2a6fd6}.batch-bar[data-v-d387b621]{background:#e3f1ff;border:1px solid #c9dff5;color:#14304d;border-radius:9px}.batch-bar button[data-v-d387b621]{color:#2a6fd6}.sticky-actions[data-v-d387b621]{background:linear-gradient(180deg,#f7fbff66,#f7fbff)}.notice.warning[data-v-d387b621]{color:#6b4c00;background:#fff6de;border:1px solid #ffe9a8;border-radius:10px}.notice[data-v-d387b621]{color:#2a6fd6;background:#eaf4ff;border-radius:10px}.code-tools[data-v-d387b621]{border:1px solid #dcebfb;border-radius:11px;background:#fff}.code-card[data-v-d387b621]{border-radius:14px;border-color:#dcebfb}.code-card .code-icon[data-v-d387b621]{color:#2a6fd6;background:#e3f1ff;border-radius:10px}.code-card.revoked[data-v-d387b621]{opacity:.6}.code-name strong[data-v-d387b621]{color:#14304d}.code-card p[data-v-d387b621]{color:#5f7c99}.code-card small[data-v-d387b621]{color:#8aa2b8}.edit-button[data-v-d387b621]{border-color:#c9dff5;color:#2a6fd6;background:#f2f8ff}.edit-button[data-v-d387b621]:hover{background:#e3f1ff;border-color:#2a6fd6}.danger-button[data-v-d387b621]{color:#c0504d;border-color:#f0cdcb;background:#fdf4f3;border-radius:8px}.delete-button[data-v-d387b621]{color:#5f7c99;border-color:#c9dff5;background:#fff;border-radius:8px}.modal[data-v-d387b621]{border-radius:18px;border:1px solid #dcebfb;box-shadow:0 24px 60px #14304d2e;background:#fff}.modal h2[data-v-d387b621]{color:#14304d}.modal p[data-v-d387b621],.modal-close[data-v-d387b621]{color:#5f7c99}.success-modal .success-mark[data-v-d387b621]{color:#fff;background:#2a6fd6}.raw-code[data-v-d387b621]{color:#14304d;background:#e3f1ff;border:1px dashed #a9bfd4;border-radius:12px;letter-spacing:.06em}.source-card[data-v-d387b621]{border-radius:14px;border-color:#dcebfb;background:linear-gradient(120deg,#f2f8ff,#fff)}.source-card strong[data-v-d387b621]{color:#14304d}.source-card small[data-v-d387b621]{color:#5f7c99}.guide-grid article[data-v-d387b621]{border:1px solid #dcebfb;border-radius:13px;background:#f7fbff}.guide-grid article b[data-v-d387b621]{color:#2a6fd6}.guide-grid h3[data-v-d387b621]{color:#14304d}.guide-grid p[data-v-d387b621]{color:#5f7c99}.directory-card[data-v-d387b621]{border-color:#dcebfb;border-radius:13px;background:#fff}.directory-card.active[data-v-d387b621]{border-color:#2a6fd6;background:#f2f8ff}.directory-card.active .directory-state[data-v-d387b621]{color:#2a6fd6;background:#e3f1ff}.directory-hint[data-v-d387b621]{border:1px dashed #c9dff5;background:#f7fbff;border-radius:11px}.directory-state[data-v-d387b621]{background:#f2f8ff;color:#5f7c99}[theme-mode=dark] .mslx-page{--brand:#4f9bff;--brand-light:#1e2b40;--surface:#1b2230;--page:#141a24;--text:#e6edf6;--muted:#93a6bf;--line:#2c374a;color:var(--text);background:linear-gradient(180deg,#182233,#141a24 320px)}[theme-mode=dark] .mslx-page h1,[theme-mode=dark] .mslx-page h2,[theme-mode=dark] .mslx-page h3,[theme-mode=dark] .mslx-page h4{color:#e6edf6}[theme-mode=dark] .mslx-page small,[theme-mode=dark] .mslx-page p{color:var(--muted)}[theme-mode=dark] .mslx-page code{background:#22304a;color:#8dc0ff}[theme-mode=dark] .mslx-page .hero{background:linear-gradient(125deg,#1c2637,#1b2230 58%,#182b44);box-shadow:0 12px 32px #00000059}[theme-mode=dark] .mslx-page .hero:before{background:#22406b;opacity:.45}[theme-mode=dark] .mslx-page .hero:after{background:#1b2c46}[theme-mode=dark] .mslx-page .hero h1{color:#f2f7ff}[theme-mode=dark] .mslx-page .hero p{color:#93a6bf}[theme-mode=dark] .mslx-page .eyebrow{color:#6fb0ff}[theme-mode=dark] .mslx-page .button.primary{background:#2f6fd0;color:#fff;box-shadow:0 8px 18px #00000059}[theme-mode=dark] .mslx-page .button.primary:hover:not(:disabled){background:#3b82f6}[theme-mode=dark] .mslx-page .button.ghost{background:#1b2230;border-color:#2c374a;color:#dbe6f4}[theme-mode=dark] .mslx-page .button.ghost:hover:not(:disabled){border-color:#4f9bff;color:#6fb0ff}[theme-mode=dark] .mslx-page .metrics article{background:#1b2230;border-color:#2c374a;box-shadow:none}[theme-mode=dark] .mslx-page .metrics article:after{background:#21314a}[theme-mode=dark] .mslx-page .metrics span,[theme-mode=dark] .mslx-page .metrics small{color:var(--muted)}[theme-mode=dark] .mslx-page .metrics strong{color:#e6edf6}[theme-mode=dark] .mslx-page .metrics .warning strong{color:#ffb26b}[theme-mode=dark] .mslx-page .section-tabs{background:#1b2230;border-color:#2c374a}[theme-mode=dark] .mslx-page .section-tabs button{color:#93a6bf}[theme-mode=dark] .mslx-page .section-tabs button.active,[theme-mode=dark] .mslx-page .panel-tabs button.active,[theme-mode=dark] .mslx-page .section-tabs b{background:#1e2b40;color:#6fb0ff}[theme-mode=dark] .mslx-page .design-card,[theme-mode=dark] .mslx-page .instance-rail,[theme-mode=dark] .mslx-page .instance-panel,[theme-mode=dark] .mslx-page .single-panel,[theme-mode=dark] .mslx-page .file-column,[theme-mode=dark] .mslx-page .code-tools,[theme-mode=dark] .mslx-page .code-card,[theme-mode=dark] .mslx-page .directory-card,[theme-mode=dark] .mslx-page .modal,[theme-mode=dark] .mslx-page .guide-grid article,[theme-mode=dark] .mslx-page .source-card{background:#1b2230;border-color:#2c374a;box-shadow:none}[theme-mode=dark] .mslx-page .rail-title span{color:#e6edf6}[theme-mode=dark] .mslx-page .icon-button{background:#1b2230;border-color:#2c374a;color:#93a6bf}[theme-mode=dark] .mslx-page .instance-button{color:#dbe6f4}[theme-mode=dark] .mslx-page .instance-button:hover{background:#22304a}[theme-mode=dark] .mslx-page .instance-button.active{background:#1e2b40}[theme-mode=dark] .mslx-page .instance-button i{color:#6b7f96}[theme-mode=dark] .mslx-page .instance-head{border-bottom-color:#26313f}[theme-mode=dark] .mslx-page .head-line h2{color:#e6edf6}[theme-mode=dark] .mslx-page .instance-head p{color:#93a6bf}[theme-mode=dark] .mslx-page .release-badge strong{color:#e6edf6}[theme-mode=dark] .mslx-page .status-pill.stopped{background:#123528;color:#5fdc9f}[theme-mode=dark] .mslx-page .status-pill.running{background:#3a1b20;color:#ff8d96}[theme-mode=dark] .mslx-page .flow{background:#161d2a}[theme-mode=dark] .mslx-page .flow span{color:#8fa3bb}[theme-mode=dark] .mslx-page .flow span.done{color:#e6edf6}[theme-mode=dark] .mslx-page .flow span b{border-color:#2c374a;background:#1b2230;color:#8fa3bb}[theme-mode=dark] .mslx-page .flow i{background:#2c374a}[theme-mode=dark] .mslx-page .panel-tabs{border-bottom-color:#26313f}[theme-mode=dark] .mslx-page .panel-tabs button{color:#93a6bf}[theme-mode=dark] .mslx-page .form-grid input,[theme-mode=dark] .mslx-page .form-grid select,[theme-mode=dark] .mslx-page .list-tools input,[theme-mode=dark] .mslx-page .side-select,[theme-mode=dark] .mslx-page .code-tools input,[theme-mode=dark] .mslx-page .code-tools select,[theme-mode=dark] .mslx-page .modal input,[theme-mode=dark] .mslx-page .modal select{background:#141a24;border-color:#2c374a;color:#e6edf6}[theme-mode=dark] .mslx-page .form-grid input::placeholder,[theme-mode=dark] .mslx-page .list-tools input::placeholder,[theme-mode=dark] .mslx-page .modal input::placeholder,[theme-mode=dark] .mslx-page .code-tools input::placeholder{color:#5f7288}[theme-mode=dark] .mslx-page .action-row{color:#93a6bf}[theme-mode=dark] .mslx-page .unsaved{color:#ffb26b}[theme-mode=dark] .mslx-page .notice{background:#1e2b40;color:#9cc4ff;border-color:#2c374a}[theme-mode=dark] .mslx-page .notice.warning{background:#332c17;border-color:#4a4222;color:#ffd979}[theme-mode=dark] .mslx-page .file-summary{background:#161d2a;color:#93a6bf}[theme-mode=dark] .mslx-page .file-summary b{color:#e6edf6}[theme-mode=dark] .mslx-page .file-column>header{background:#182231;border-bottom-color:#26313f}[theme-mode=dark] .mslx-page .sync-column>header{background:#1e2b40}[theme-mode=dark] .mslx-page .sync-column>header>span{background:#22344f;color:#8dc0ff}[theme-mode=dark] .mslx-page .file-item{background:#1f2837;border-color:#2b3747}[theme-mode=dark] .mslx-page .file-item:hover{background:#243247;border-color:#3a4c63}[theme-mode=dark] .mslx-page .file-item.pending{background:#2e2a1c;border-color:#4a4222}[theme-mode=dark] .mslx-page .file-main strong{color:#e6edf6}[theme-mode=dark] .mslx-page .file-main small,[theme-mode=dark] .mslx-page .file-main p{color:#93a6bf}[theme-mode=dark] .mslx-page .pending-tag{background:#4a4222;color:#ffd979}[theme-mode=dark] .mslx-page .server-tag{background:#232f40;color:#9fb3c9}[theme-mode=dark] .mslx-page .list-tools button,[theme-mode=dark] .mslx-page .file-actions button,[theme-mode=dark] .mslx-page .move-back{background:#1b2230;border-color:#2c374a;color:#8dc0ff}[theme-mode=dark] .mslx-page .batch-bar{background:#1e2b40;border-color:#2c374a;color:#dbe6f4}[theme-mode=dark] .mslx-page .batch-bar button{background:#1b2230;border-color:#2c374a;color:#8dc0ff}[theme-mode=dark] .mslx-page .sticky-actions{background:linear-gradient(180deg,#141a248c,#141a24);border-color:#2c374a;box-shadow:0 8px 24px #00000073}[theme-mode=dark] .mslx-page .directory-card.active{background:#1e2b40;border-color:#2f6fd0}[theme-mode=dark] .mslx-page .directory-icon{background:#141a24;color:#93a6bf}[theme-mode=dark] .mslx-page .directory-card.active .directory-icon{background:#22304a;color:#6fb0ff;box-shadow:none}[theme-mode=dark] .mslx-page .directory-title strong{color:#e6edf6}[theme-mode=dark] .mslx-page .directory-description,[theme-mode=dark] .mslx-page .directory-files{color:#93a6bf}[theme-mode=dark] .mslx-page .directory-state{background:#141a24;color:#93a6bf}[theme-mode=dark] .mslx-page .directory-card.active .directory-state{background:#22304a;color:#6fb0ff}[theme-mode=dark] .mslx-page .directory-hint{background:#161d2a;border-color:#2c374a}[theme-mode=dark] .mslx-page .directory-hint p,[theme-mode=dark] .mslx-page .directory-hint>span{color:#93a6bf}[theme-mode=dark] .mslx-page .directory-total strong{color:#6fb0ff}[theme-mode=dark] .mslx-page .code-tools span{color:#93a6bf}[theme-mode=dark] .mslx-page .code-card .code-icon{background:#22304a;color:#6fb0ff}[theme-mode=dark] .mslx-page .code-name strong{color:#e6edf6}[theme-mode=dark] .mslx-page .code-name .enabled{background:#123528;color:#5fdc9f}[theme-mode=dark] .mslx-page .code-name .disabled{background:#2a3242;color:#93a6bf}[theme-mode=dark] .mslx-page .code-card p{color:#93a6bf}[theme-mode=dark] .mslx-page .code-card small{color:#6b7f96}[theme-mode=dark] .mslx-page .edit-button{background:#1e2b40;border-color:#2c374a;color:#6fb0ff}[theme-mode=dark] .mslx-page .danger-button{background:#33202a;border-color:#5a3040;color:#ff8d96}[theme-mode=dark] .mslx-page .delete-button{background:#1b2230;border-color:#2c374a;color:#9fb3c9}[theme-mode=dark] .mslx-page .guide-grid article{background:linear-gradient(145deg,#1b2230,#161d2a)}[theme-mode=dark] .mslx-page .guide-grid h3{color:#e6edf6}[theme-mode=dark] .mslx-page .guide-grid p{color:#93a6bf}[theme-mode=dark] .mslx-page .source-card{background:linear-gradient(120deg,#1b2230,#182b44)}[theme-mode=dark] .mslx-page .source-card span,[theme-mode=dark] .mslx-page .source-card small{color:#93a6bf}[theme-mode=dark] .mslx-page .source-card strong{color:#e6edf6}[theme-mode=dark] .mslx-page .source-card .button.primary{background:#2f6fd0;color:#fff}[theme-mode=dark] .mslx-page .modal-backdrop{background:#060a10a8}[theme-mode=dark] .mslx-page .modal h2{color:#e6edf6}[theme-mode=dark] .mslx-page .modal p,[theme-mode=dark] .mslx-page .modal-close{color:#93a6bf}[theme-mode=dark] .mslx-page .modal .check span{color:#dbe6f4}[theme-mode=dark] .mslx-page .raw-code{background:#22304a;border-color:#3a4c63;color:#cfe2ff}[theme-mode=dark] .mslx-page .success-modal .success-mark{background:#2f6fd0;color:#fff}[theme-mode=dark] .mslx-page .empty{color:#93a6bf}[theme-mode=dark] .mslx-page .empty.large{border-color:#2c374a}.qq-state[data-v-d387b621]{font-size:18px!important}.qq-state.ok[data-v-d387b621]{color:#22a06b}.player-chips[data-v-d387b621]{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.code-icon.head[data-v-d387b621]{width:40px;height:40px;padding:0;overflow:hidden;background-color:var(--brand-light);background-repeat:no-repeat;background-size:320px 320px;background-position:-40px -40px;image-rendering:pixelated;font-size:15px;line-height:40px}.chip[data-v-d387b621]{padding:6px 11px;border:1px solid var(--line);border-radius:999px;background:var(--page);color:var(--text);font-size:12px;cursor:pointer}.chip[data-v-d387b621]:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-light)}.chip.wide[data-v-d387b621]{border-radius:10px}.chip em[data-v-d387b621]{margin-left:6px;color:var(--muted);font-style:normal;font-size:11px}.muted-line[data-v-d387b621]{color:var(--muted);font-size:12px}.section-gap[data-v-d387b621]{margin-top:24px}.section-gap-sm[data-v-d387b621]{margin-top:14px}.flat-input[data-v-d387b621]{flex:1;height:38px;padding:0 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text)}.log-box[data-v-d387b621]{margin-top:10px;max-height:250px;overflow:auto;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--page)}.log-box.inline[data-v-d387b621]{max-height:200px;padding:0;border:0;background:transparent}.log-line[data-v-d387b621]{display:flex;gap:9px;padding:3px 0;font-size:12px;line-height:1.5}.log-time[data-v-d387b621]{flex:0 0 62px;color:var(--muted);font-family:ui-monospace,monospace;font-size:11px}.log-msg[data-v-d387b621]{flex:1;white-space:pre-wrap;word-break:break-all}.log-msg.warn[data-v-d387b621]{color:#e37318}.log-msg.error[data-v-d387b621]{color:#c62f3a}.log-msg.debug[data-v-d387b621]{color:var(--muted)}.check-grid[data-v-d387b621]{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.check[data-v-d387b621]{display:flex;gap:8px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--page);font-size:13px;cursor:pointer}.check input[data-v-d387b621],.inline-check input[data-v-d387b621]{width:16px;height:16px;margin:0;accent-color:var(--brand)}.inline-check[data-v-d387b621]{display:inline-flex;gap:7px;align-items:center;margin-left:12px;color:var(--muted);font-size:12px}.recent-row[data-v-d387b621]{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.custom-list[data-v-d387b621]{display:flex;flex-direction:column;gap:8px;margin-top:14px}.custom-item[data-v-d387b621]{display:grid;grid-template-columns:200px 1fr auto;gap:9px;align-items:center}.custom-item input[data-v-d387b621]{height:36px;padding:0 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text)}.add-server[data-v-d387b621]{width:100%;margin-top:10px}.content-card.inner[data-v-d387b621]{padding:20px 0 0}textarea[data-v-d387b621]{padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);font:inherit;font-size:13px;resize:vertical}.span-2[data-v-d387b621]{grid-column:1 / -1}input[disabled][data-v-d387b621]{opacity:.65}@media(max-width:760px){.mslx-page.qq-page[data-v-d387b621]{padding:10px 10px 26px}.metrics[data-v-d387b621]{grid-template-columns:1fr 1fr;gap:9px}.metrics article[data-v-d387b621]{padding:13px 14px}.metrics strong[data-v-d387b621]{font-size:21px}.qq-state[data-v-d387b621]{font-size:15px!important;line-height:1.4}.section-tabs[data-v-d387b621]{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.section-tabs button[data-v-d387b621]{flex:0 0 auto;padding:9px 13px}.workspace[data-v-d387b621]{grid-template-columns:1fr;gap:10px}.instance-rail[data-v-d387b621]{display:flex;flex-direction:row;gap:7px;overflow-x:auto;padding:9px}.rail-title[data-v-d387b621]{min-width:120px;padding:4px 6px}.instance-button[data-v-d387b621]{min-width:178px;padding:10px}.add-server[data-v-d387b621]{min-width:132px;width:auto;margin-top:0;align-self:center}.instance-head[data-v-d387b621]{padding:15px 16px;gap:10px}.head-line h2[data-v-d387b621]{font-size:18px}.instance-head p[data-v-d387b621]{max-width:100%;font-size:11px}.panel-tabs[data-v-d387b621]{overflow-x:auto;padding:0;-webkit-overflow-scrolling:touch}.panel-tabs button[data-v-d387b621]{padding:13px 12px;font-size:13px;white-space:nowrap}.content-card[data-v-d387b621],.files-section[data-v-d387b621]{padding:15px}.single-panel[data-v-d387b621]{padding:16px}.form-grid[data-v-d387b621]{grid-template-columns:1fr;gap:12px;margin-top:14px}.check-grid[data-v-d387b621]{grid-template-columns:1fr 1fr;gap:8px}.custom-item[data-v-d387b621]{grid-template-columns:1fr}.action-row[data-v-d387b621]{flex-direction:column;align-items:stretch;gap:9px;margin-top:14px}.action-row>div[data-v-d387b621]{display:flex;flex-wrap:wrap;gap:8px}.action-row>div .button[data-v-d387b621]{flex:1 1 calc(50% - 8px);min-height:42px;padding:0 10px}.action-row>.button[data-v-d387b621]{width:100%;min-height:42px}.inline-check[data-v-d387b621]{margin:0 10px 6px 0;min-height:28px}.flat-input[data-v-d387b621]{width:100%;flex:1 1 100%}.add-server[data-v-d387b621]{width:100%}.log-box[data-v-d387b621]{max-height:210px;padding:8px 10px}.log-time[data-v-d387b621]{flex-basis:52px;font-size:10px}.log-line[data-v-d387b621]{font-size:11px}.chip[data-v-d387b621]{padding:8px 12px}.recent-row[data-v-d387b621]{gap:7px}.code-grid[data-v-d387b621]{grid-template-columns:1fr}.code-card[data-v-d387b621]{grid-template-columns:34px 1fr;row-gap:8px}.code-card .code-actions[data-v-d387b621]{grid-column:2;justify-self:start}.code-actions .danger-button[data-v-d387b621]{min-height:34px}.guide-grid[data-v-d387b621]{grid-template-columns:1fr}.source-card[data-v-d387b621]{flex-direction:column;align-items:flex-start;gap:12px}.source-card .button[data-v-d387b621]{width:100%}input[data-v-d387b621],select[data-v-d387b621],textarea[data-v-d387b621],.flat-input[data-v-d387b621]{font-size:16px}.form-grid input[data-v-d387b621],.form-grid select[data-v-d387b621]{height:42px}.button[data-v-d387b621]{min-height:40px}}@media(max-width:420px){.metrics[data-v-d387b621]{grid-template-columns:1fr 1fr}.check-grid[data-v-d387b621]{grid-template-columns:1fr}.action-row>div .button[data-v-d387b621]{flex:1 1 100%}}.inline[data-v-d387b621]{display:inline}.b[data-v-d387b621]{border-width:1px}.tab[data-v-d387b621]{-moz-tab-size:4;-o-tab-size:4;tab-size:4}')),document.head.appendChild(a)}}catch(d){console.error("vite-plugin-css-injected-by-js",d)}})();
+function Ce(N) {
   return N && N.__esModule && Object.prototype.hasOwnProperty.call(N, "default") ? N.default : N;
 }
-var X, de;
-function he() {
-  return de || (de = 1, X = Vue), X;
-}
-var e = he(), H, ie;
-function Ce() {
-  return ie || (ie = 1, H = TDesign), H;
-}
-var d = Ce(), K, ce;
+var H, ie;
 function xe() {
-  return ce || (ce = 1, K = mslxRequest), K;
+  return ie || (ie = 1, H = Vue), H;
 }
-var qe = xe();
-const De = /* @__PURE__ */ we(qe), Y = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq", Se = /* @__PURE__ */ e.defineComponent({
+var e = xe(), K, ce;
+function qe() {
+  return ce || (ce = 1, K = TDesign), K;
+}
+var d = qe(), Y, ue;
+function De() {
+  return ue || (ue = 1, Y = mslxRequest), Y;
+}
+var Se = De();
+const Be = /* @__PURE__ */ Ce(Se), Z = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq", Me = /* @__PURE__ */ e.defineComponent({
   __name: "QqPage",
   setup(N) {
-    const x = e.ref(!0), k = e.ref(""), y = e.ref(!1), f = e.ref(0), s = e.ref(""), V = e.ref("servers"), u = e.ref("overview"), c = e.ref({ qq: {}, stats: {}, servers: [] }), o = e.ref(null), Z = e.ref([]), U = e.ref([]), q = e.ref([]), D = e.ref([]), S = e.ref(""), B = e.ref(""), $ = e.ref(""), _ = e.ref(0), g = e.ref(0), M = e.ref([]), C = e.ref({}), v = e.ref(""), T = e.ref(""), O = e.ref("minecraft:diamond"), P = e.ref("1"), Q = e.ref(""), L = e.ref("survival"), A = e.ref(""), z = e.ref("day"), R = e.ref("clear");
-    let j = null;
-    const ee = e.computed(() => c.value?.qq?.status === "online"), ue = e.computed(() => {
+    const x = e.ref(!0), k = e.ref(""), y = e.ref(!1), f = e.ref(0), s = e.ref(""), V = e.ref("servers"), u = e.ref("overview"), c = e.ref({ qq: {}, stats: {}, servers: [] }), o = e.ref(null), _ = e.ref([]), U = e.ref([]), D = e.ref([]), q = e.ref([]), $ = e.ref({}), S = e.ref(""), B = e.ref(""), O = e.ref(""), ee = e.ref(0), g = e.ref(0), M = e.ref([]), C = e.ref({}), v = e.ref(""), T = e.ref(""), P = e.ref("minecraft:diamond"), Q = e.ref("1"), L = e.ref(""), A = e.ref("survival"), z = e.ref(""), R = e.ref("day"), j = e.ref("clear");
+    let F = null;
+    const te = e.computed(() => c.value?.qq?.status === "online"), me = e.computed(() => {
       const n = c.value?.qq?.status;
       return n === "online" ? c.value?.qq?.selfName ? `已上线：${c.value.qq.selfName}` : "已上线" : n === "connecting" ? "正在连接…" : n === "error" ? "连接失败" : "未连接";
-    }), me = e.computed(
+    }), ve = e.computed(
       () => (c.value?.servers || []).reduce((n, t) => n + (t.players || 0), 0)
     ), b = e.computed(() => (c.value?.servers || [])[g.value] || { players: 0, playerList: [], running: !1, name: "", instanceId: 0 }), a = e.computed(() => o.value?.servers?.[g.value] || null);
-    function te() {
+    function le() {
       return { open: !0, close: !0, restart: !1, offline: !1, recover: !1, join: !1, quit: !1, death: !1, count: !1 };
     }
-    function le() {
+    function ne() {
       return { enabled: !1, minutes: 30, text: "服务器 {服名} 正在运行，当前在线 {在线} 人：{玩家}" };
     }
-    function ne() {
+    function ae() {
       return { enabled: !1, keywords: ["Exception", "crash", "OutOfMemory"], cooldownMinutes: 10 };
     }
-    function ve() {
-      const n = window, t = n.mslxRequest || n.MSLX_API || n.mslxApi || De;
+    function pe() {
+      const n = window, t = n.mslxRequest || n.MSLX_API || n.mslxApi || Be;
       return t && typeof t.get == "function" ? t : null;
     }
-    function pe(n) {
+    function Ve(n) {
       if (!n || typeof n != "object") return n;
       if (n.data !== void 0 && (n.status !== void 0 || n.config !== void 0) && (n = n.data), n && typeof n == "object" && n.code !== void 0) {
         if (n.code !== 200) throw new Error(n.message || "请求失败");
@@ -48,13 +48,13 @@ const De = /* @__PURE__ */ we(qe), Y = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq
       return n;
     }
     async function m(n, t = {}) {
-      const l = (t.method || "GET").toUpperCase(), r = t.body ? JSON.parse(t.body) : void 0, p = ve();
+      const l = (t.method || "GET").toUpperCase(), r = t.body ? JSON.parse(t.body) : void 0, p = pe();
       let E;
       if (p) {
         const h = { requestToSlaveNode: !1, withToken: !0 };
-        E = l === "GET" ? await p.get({ url: Y + n }, h) : await p.post({ url: Y + n, data: r }, h);
+        E = l === "GET" ? await p.get({ url: Z + n }, h) : await p.post({ url: Z + n, data: r }, h);
       } else {
-        const h = localStorage.getItem("mslx-web-token") || "", I = await fetch(Y + n, {
+        const h = localStorage.getItem("mslx-web-token") || "", I = await fetch(Z + n, {
           method: l,
           credentials: "include",
           headers: { "Content-Type": "application/json", ...h ? { "x-user-token": h } : {} },
@@ -63,50 +63,61 @@ const De = /* @__PURE__ */ we(qe), Y = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq
         if (!I.ok) throw new Error(`请求失败 HTTP ${I.status}${I.status === 401 ? "（认证凭证没带上）" : ""}`);
         E = await I.json();
       }
-      return pe(E);
+      return Ve(E);
     }
-    async function ae() {
+    async function oe() {
       k.value = "", x.value = !0;
       try {
         const [n, t, l] = await Promise.all([m("/status"), m("/config"), m("/instances")]);
-        c.value = n, o.value = t.config, Z.value = l, B.value = (t.config.qq.ownerOpenIds || []).join(`
+        c.value = n, o.value = t.config, _.value = l, B.value = (t.config.qq.ownerOpenIds || []).join(`
 `), o.value.servers || (o.value.servers = []), o.value.qq.customCommands = o.value.qq.customCommands || [], o.value.servers.forEach((r) => {
-          r.events || (r.events = te()), r.broadcast || (r.broadcast = le()), r.alert || (r.alert = ne()), C.value[r.instanceId] = (r.alert.keywords || []).join(`
+          r.events || (r.events = le()), r.broadcast || (r.broadcast = ne()), r.alert || (r.alert = ae()), C.value[r.instanceId] = (r.alert.keywords || []).join(`
 `);
-        }), await Promise.all([F(), oe(), J()]);
+        }), await Promise.all([J(), se(), G()]);
       } catch (n) {
         k.value = n?.message || String(n);
       } finally {
         x.value = !1;
       }
     }
-    async function F() {
+    async function J() {
       try {
         U.value = await m("/recent");
       } catch {
       }
     }
-    async function oe() {
+    async function se() {
       try {
-        const n = await m(`/logs?after=${_.value}&count=120`);
-        Array.isArray(n) && n.length && (q.value = [...q.value, ...n].slice(-160), _.value = n[n.length - 1].seq);
+        const n = await m(`/logs?after=${ee.value}&count=120`);
+        Array.isArray(n) && n.length && (D.value = [...D.value, ...n].slice(-160), ee.value = n[n.length - 1].seq);
       } catch {
       }
     }
-    async function J() {
+    async function G() {
       try {
-        D.value = await m("/bindings");
+        q.value = await m("/bindings"), q.value.forEach(async (n) => {
+          if (n?.openId)
+            try {
+              const t = await m(`/avatar?name=${encodeURIComponent(n.mc || "")}&uuid=${encodeURIComponent(n.mcUuid || "")}`);
+              t?.skin && ($.value[n.openId] = t.skin);
+            } catch {
+            }
+        });
       } catch {
       }
+    }
+    function Ee(n) {
+      const t = $.value[n];
+      return t ? { backgroundImage: `url("${t}")` } : {};
     }
     async function w() {
       try {
         c.value = await m("/status");
       } catch {
       }
-      await Promise.all([oe(), F()]);
+      await Promise.all([se(), J()]);
     }
-    function se(n) {
+    function re(n) {
       M.value = [{ t: (/* @__PURE__ */ new Date()).toLocaleTimeString(), text: n }, ...M.value].slice(0, 12);
     }
     async function i(n, t = "", l = "", r = "") {
@@ -125,15 +136,15 @@ const De = /* @__PURE__ */ we(qe), Y = "/api/plugin/mslx-plugin-kajiuli-qqbot/qq
           method: "POST",
           body: JSON.stringify({ instanceId: p.instanceId, action: n, a: t, b: l, c: r })
         }), h = E?.output ? E.output : E?.silent ? "（命令已发出，没有回显）" : "（没有回显）";
-        se(`${E?.command || n}
+        re(`${E?.command || n}
 ${h}`), d.MessagePlugin.success("已执行 " + (E?.command || n)), await w();
       } catch (E) {
-        d.MessagePlugin.error(E?.message || "执行失败"), se(`失败：${E?.message || ""}`);
+        d.MessagePlugin.error(E?.message || "执行失败"), re(`失败：${E?.message || ""}`);
       } finally {
         s.value = "";
       }
     }
-    async function G(n) {
+    async function W(n) {
       f.value = n.instanceId;
       try {
         const t = JSON.parse(JSON.stringify(n));
@@ -145,9 +156,9 @@ ${h}`), d.MessagePlugin.success("已执行 " + (E?.command || n)), await w();
         f.value = 0;
       }
     }
-    function Ve() {
+    function Ne() {
       if (!o.value) return;
-      const n = o.value.servers.map((l) => l.instanceId), t = Z.value.find((l) => !n.includes(l.id));
+      const n = o.value.servers.map((l) => l.instanceId), t = _.value.find((l) => !n.includes(l.id));
       if (!t) {
         d.MessagePlugin.warning("所有实例都加过了");
         return;
@@ -162,17 +173,17 @@ ${h}`), d.MessagePlugin.success("已执行 " + (E?.command || n)), await w();
         allowCmd: !0,
         offlineMinutes: 10,
         restartWindow: 300,
-        events: te(),
-        broadcast: le(),
-        alert: ne()
+        events: le(),
+        broadcast: ne(),
+        alert: ae()
       }), C.value[t.id] = `Exception
 crash
 OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessagePlugin.success("已加到列表，填完群 / 频道记得「保存这台」");
     }
-    function Ee(n) {
+    function ge(n) {
       o.value && (o.value.servers.splice(n, 1), g.value >= o.value.servers.length && (g.value = Math.max(0, o.value.servers.length - 1)));
     }
-    async function W(n = !0) {
+    async function X(n = !0) {
       if (o.value) {
         y.value = !0;
         try {
@@ -188,7 +199,7 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
         }
       }
     }
-    async function Ne() {
+    async function be() {
       s.value = "gateway";
       try {
         await m("/gateway/restart", { method: "POST", body: "{}" }), d.MessagePlugin.success("已触发重连"), await w();
@@ -198,7 +209,7 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
         s.value = "";
       }
     }
-    async function re() {
+    async function de() {
       s.value = "reload";
       try {
         const n = await m("/config/reload", { method: "POST", body: "{}" });
@@ -209,12 +220,12 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
         s.value = "";
       }
     }
-    async function ge() {
+    async function ke() {
       s.value = "test";
       try {
         const n = a.value, t = await m("/test", {
           method: "POST",
-          body: JSON.stringify({ groupOpenId: n?.groupOpenId || "", channelId: n?.channelId || "", text: $.value || "" })
+          body: JSON.stringify({ groupOpenId: n?.groupOpenId || "", channelId: n?.channelId || "", text: O.value || "" })
         });
         d.MessagePlugin.success(t?.sent ? "测试消息已发出" : "已提交");
       } catch (n) {
@@ -223,44 +234,44 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
         s.value = "";
       }
     }
-    async function be(n) {
+    async function ye(n) {
       try {
-        await m("/bindings/remove", { method: "POST", body: JSON.stringify({ openId: n }) }), d.MessagePlugin.success("已解除绑定"), await J();
+        await m("/bindings/remove", { method: "POST", body: JSON.stringify({ openId: n }) }), d.MessagePlugin.success("已解除绑定"), await G();
       } catch (t) {
         d.MessagePlugin.error(t?.message || "操作失败");
       }
     }
-    function ke() {
+    function fe() {
       o.value?.qq.customCommands.push({ name: "", cmd: "" });
     }
-    function ye(n) {
+    function we(n) {
       o.value?.qq.customCommands.splice(n, 1);
     }
-    function fe(n) {
+    function he(n) {
       const t = a.value;
       t && (n.kind === "group" ? t.groupOpenId = n.id : n.kind === "guild" && (t.channelId = n.id), d.MessagePlugin.success("已填入，记得「保存这台」"));
     }
     return e.onMounted(async () => {
-      await ae(), j = setInterval(w, 4e3);
+      await oe(), F = setInterval(w, 4e3);
     }), e.onUnmounted(() => {
-      j && clearInterval(j);
+      F && clearInterval(F);
     }), (n, t) => (e.openBlock(), e.createElementBlock("div", { class: "mslx-page qq-page" }, [
       e.createElementVNode("section", { class: "hero design-card" }, [
         e.createElementVNode("div", null, [
           e.createElementVNode("div", { class: "eyebrow" }, "KAJIULI QQ BOT · " + e.toDisplayString(c.value?.qq?.selfName || "QQ 官方机器人"), 1),
-          e.createElementVNode("h1", null, "QQ 机器人"),
-          e.createElementVNode("p", null, "群 / 频道里 @ 一下就能查状态、开服停服、管玩家；事件播报、定时播报、日志告警都在这一页配。")
+          e.createElementVNode("h1", null, "QQ Bot"),
+          e.createElementVNode("p", null, "QQ 机器人：群 / 频道里 @ 一下就能查状态、开服停服、管玩家；事件播报、定时播报、日志告警都在这一页配。")
         ]),
         e.createElementVNode("div", { class: "hero-actions" }, [
           e.createElementVNode("button", {
             class: "button ghost",
             disabled: s.value === "reload",
-            onClick: re
+            onClick: de
           }, "重新读配置", 8, ["disabled"]),
           e.createElementVNode("button", {
             class: "button primary",
             disabled: s.value === "gateway",
-            onClick: Ne
+            onClick: be
           }, e.toDisplayString(s.value === "gateway" ? "连接中…" : "重连 QQ"), 9, ["disabled"])
         ])
       ]),
@@ -268,13 +279,13 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
         e.createElementVNode("article", { class: "design-card" }, [
           e.createElementVNode("span", null, "QQ 连接"),
           e.createElementVNode("strong", {
-            class: e.normalizeClass(["qq-state", { ok: ee.value }])
-          }, e.toDisplayString(ue.value), 3),
-          e.createElementVNode("small", null, e.toDisplayString(c.value?.qq?.error || (ee.value ? "长连接正常" : "填好 AppID / Secret 后自动连")), 1)
+            class: e.normalizeClass(["qq-state", { ok: te.value }])
+          }, e.toDisplayString(me.value), 3),
+          e.createElementVNode("small", null, e.toDisplayString(c.value?.qq?.error || (te.value ? "长连接正常" : "填好 AppID / Secret 后自动连")), 1)
         ]),
         e.createElementVNode("article", { class: "design-card" }, [
           e.createElementVNode("span", null, "在线玩家"),
-          e.createElementVNode("strong", null, e.toDisplayString(me.value), 1),
+          e.createElementVNode("strong", null, e.toDisplayString(ve.value), 1),
           e.createElementVNode("small", null, "所有已接服合计")
         ]),
         e.createElementVNode("article", { class: "design-card" }, [
@@ -302,7 +313,7 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
           onClick: t[2] || (t[2] = (l) => V.value = "bindings")
         }, [
           e.createTextVNode("绑定 "),
-          e.createElementVNode("b", null, e.toDisplayString(D.value.length), 1)
+          e.createElementVNode("b", null, e.toDisplayString(q.value.length), 1)
         ], 2),
         e.createElementVNode("button", {
           class: e.normalizeClass({ active: V.value === "guide" }),
@@ -325,7 +336,7 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
         e.createElementVNode("p", null, e.toDisplayString(k.value), 1),
         e.createElementVNode("button", {
           class: "button primary",
-          onClick: ae
+          onClick: oe
         }, "重试")
       ])) : V.value === "servers" ? (e.openBlock(), e.createElementBlock("main", {
         key: 2,
@@ -363,7 +374,7 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
           }, "还没接服务器")),
           e.createElementVNode("button", {
             class: "button ghost add-server",
-            onClick: Ve
+            onClick: Ne
           }, "＋ 添加服务器")
         ]),
         e.createElementVNode("section", { class: "instance-panel design-card" }, [
@@ -440,17 +451,17 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
             ]),
             e.createElementVNode("div", { class: "action-row" }, [
               e.withDirectives(e.createElementVNode("input", {
-                "onUpdate:modelValue": t[10] || (t[10] = (l) => $.value = l),
+                "onUpdate:modelValue": t[10] || (t[10] = (l) => O.value = l),
                 class: "flat-input",
                 placeholder: "留空就发默认的测试文案"
               }, null, 512), [
-                [e.vModelText, $.value]
+                [e.vModelText, O.value]
               ]),
               e.createElementVNode("div", null, [
                 e.createElementVNode("button", {
                   class: "button primary",
                   disabled: s.value === "test",
-                  onClick: ge
+                  onClick: ke
                 }, "发送", 8, ["disabled"])
               ])
             ]),
@@ -461,7 +472,7 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
               ])
             ]),
             e.createElementVNode("div", { class: "log-box" }, [
-              (e.openBlock(!0), e.createElementBlock(e.Fragment, null, e.renderList(q.value.slice(-12).reverse(), (l) => (e.openBlock(), e.createElementBlock("div", {
+              (e.openBlock(!0), e.createElementBlock(e.Fragment, null, e.renderList(D.value.slice(-12).reverse(), (l) => (e.openBlock(), e.createElementBlock("div", {
                 key: l.seq,
                 class: "log-line"
               }, [
@@ -470,7 +481,7 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
                   class: e.normalizeClass(["log-msg", l.level])
                 }, e.toDisplayString(l.message), 3)
               ]))), 128)),
-              q.value.length ? e.createCommentVNode("", !0) : (e.openBlock(), e.createElementBlock("div", {
+              D.value.length ? e.createCommentVNode("", !0) : (e.openBlock(), e.createElementBlock("div", {
                 key: 0,
                 class: "muted-line"
               }, "还没有日志"))
@@ -575,41 +586,41 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
               e.createElementVNode("label", null, [
                 e.createElementVNode("span", null, "游戏模式"),
                 e.withDirectives(e.createElementVNode("select", {
-                  "onUpdate:modelValue": t[22] || (t[22] = (l) => L.value = l)
+                  "onUpdate:modelValue": t[22] || (t[22] = (l) => A.value = l)
                 }, [
                   e.createElementVNode("option", { value: "survival" }, "生存 survival"),
                   e.createElementVNode("option", { value: "creative" }, "创造 creative"),
                   e.createElementVNode("option", { value: "adventure" }, "冒险 adventure"),
                   e.createElementVNode("option", { value: "spectator" }, "旁观 spectator")
                 ], 512), [
-                  [e.vModelSelect, L.value]
+                  [e.vModelSelect, A.value]
                 ])
               ]),
               e.createElementVNode("label", null, [
                 e.createElementVNode("span", null, "物品 ID"),
                 e.withDirectives(e.createElementVNode("input", {
-                  "onUpdate:modelValue": t[23] || (t[23] = (l) => O.value = l),
+                  "onUpdate:modelValue": t[23] || (t[23] = (l) => P.value = l),
                   placeholder: "minecraft:diamond"
-                }, null, 512), [
-                  [e.vModelText, O.value]
-                ])
-              ]),
-              e.createElementVNode("label", null, [
-                e.createElementVNode("span", null, "数量"),
-                e.withDirectives(e.createElementVNode("input", {
-                  "onUpdate:modelValue": t[24] || (t[24] = (l) => P.value = l),
-                  placeholder: "1"
                 }, null, 512), [
                   [e.vModelText, P.value]
                 ])
               ]),
               e.createElementVNode("label", null, [
-                e.createElementVNode("span", null, "传送目标（玩家名或 x y z）"),
+                e.createElementVNode("span", null, "数量"),
                 e.withDirectives(e.createElementVNode("input", {
-                  "onUpdate:modelValue": t[25] || (t[25] = (l) => Q.value = l),
-                  placeholder: "Steve 或 0 64 0"
+                  "onUpdate:modelValue": t[24] || (t[24] = (l) => Q.value = l),
+                  placeholder: "1"
                 }, null, 512), [
                   [e.vModelText, Q.value]
+                ])
+              ]),
+              e.createElementVNode("label", null, [
+                e.createElementVNode("span", null, "传送目标（玩家名或 x y z）"),
+                e.withDirectives(e.createElementVNode("input", {
+                  "onUpdate:modelValue": t[25] || (t[25] = (l) => L.value = l),
+                  placeholder: "Steve 或 0 64 0"
+                }, null, 512), [
+                  [e.vModelText, L.value]
                 ])
               ])
             ]),
@@ -619,17 +630,17 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
                 e.createElementVNode("button", {
                   class: "button ghost",
                   disabled: !!s.value,
-                  onClick: t[26] || (t[26] = (l) => i("gamemode", v.value, L.value))
+                  onClick: t[26] || (t[26] = (l) => i("gamemode", v.value, A.value))
                 }, "切换模式", 8, ["disabled"]),
                 e.createElementVNode("button", {
                   class: "button ghost",
                   disabled: !!s.value,
-                  onClick: t[27] || (t[27] = (l) => i("give", v.value, O.value, P.value))
+                  onClick: t[27] || (t[27] = (l) => i("give", v.value, P.value, Q.value))
                 }, "给物品", 8, ["disabled"]),
                 e.createElementVNode("button", {
                   class: "button ghost",
                   disabled: !!s.value,
-                  onClick: t[28] || (t[28] = (l) => i("tp", v.value, Q.value))
+                  onClick: t[28] || (t[28] = (l) => i("tp", v.value, L.value))
                 }, "传送", 8, ["disabled"])
               ])
             ]),
@@ -643,35 +654,35 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
               e.createElementVNode("label", null, [
                 e.createElementVNode("span", null, "时间"),
                 e.withDirectives(e.createElementVNode("select", {
-                  "onUpdate:modelValue": t[29] || (t[29] = (l) => z.value = l)
+                  "onUpdate:modelValue": t[29] || (t[29] = (l) => R.value = l)
                 }, [
                   e.createElementVNode("option", { value: "day" }, "白天 day"),
                   e.createElementVNode("option", { value: "noon" }, "正午 noon"),
                   e.createElementVNode("option", { value: "night" }, "夜晚 night"),
                   e.createElementVNode("option", { value: "midnight" }, "午夜 midnight")
                 ], 512), [
-                  [e.vModelSelect, z.value]
+                  [e.vModelSelect, R.value]
                 ])
               ]),
               e.createElementVNode("label", null, [
                 e.createElementVNode("span", null, "天气"),
                 e.withDirectives(e.createElementVNode("select", {
-                  "onUpdate:modelValue": t[30] || (t[30] = (l) => R.value = l)
+                  "onUpdate:modelValue": t[30] || (t[30] = (l) => j.value = l)
                 }, [
                   e.createElementVNode("option", { value: "clear" }, "晴 clear"),
                   e.createElementVNode("option", { value: "rain" }, "雨 rain"),
                   e.createElementVNode("option", { value: "thunder" }, "雷雨 thunder")
                 ], 512), [
-                  [e.vModelSelect, R.value]
+                  [e.vModelSelect, j.value]
                 ])
               ]),
               e.createElementVNode("label", { class: "span-2" }, [
                 e.createElementVNode("span", null, "公屏公告"),
                 e.withDirectives(e.createElementVNode("input", {
-                  "onUpdate:modelValue": t[31] || (t[31] = (l) => A.value = l),
+                  "onUpdate:modelValue": t[31] || (t[31] = (l) => z.value = l),
                   placeholder: "今晚 20:00 例行维护"
                 }, null, 512), [
-                  [e.vModelText, A.value]
+                  [e.vModelText, z.value]
                 ])
               ])
             ]),
@@ -681,12 +692,12 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
                 e.createElementVNode("button", {
                   class: "button ghost",
                   disabled: !!s.value,
-                  onClick: t[32] || (t[32] = (l) => i("time", z.value))
+                  onClick: t[32] || (t[32] = (l) => i("time", R.value))
                 }, "设置时间", 8, ["disabled"]),
                 e.createElementVNode("button", {
                   class: "button ghost",
                   disabled: !!s.value,
-                  onClick: t[33] || (t[33] = (l) => i("weather", R.value))
+                  onClick: t[33] || (t[33] = (l) => i("weather", j.value))
                 }, "设置天气", 8, ["disabled"]),
                 e.createElementVNode("button", {
                   class: "button ghost",
@@ -696,7 +707,7 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
                 e.createElementVNode("button", {
                   class: "button ghost",
                   disabled: !!s.value,
-                  onClick: t[35] || (t[35] = (l) => i("say", A.value))
+                  onClick: t[35] || (t[35] = (l) => i("say", z.value))
                 }, "发公告", 8, ["disabled"]),
                 e.createElementVNode("button", {
                   class: "button ghost",
@@ -800,14 +811,14 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
               ]),
               e.createElementVNode("button", {
                 class: "button ghost",
-                onClick: F
+                onClick: J
               }, "刷新")
             ]),
             e.createElementVNode("div", { class: "recent-row" }, [
               (e.openBlock(!0), e.createElementBlock(e.Fragment, null, e.renderList(U.value, (l) => (e.openBlock(), e.createElementBlock("button", {
                 key: l.kind + l.id,
                 class: "chip wide",
-                onClick: (r) => fe(l)
+                onClick: (r) => he(l)
               }, [
                 e.createTextVNode(e.toDisplayString(l.name || l.id) + " ", 1),
                 e.createElementVNode("em", null, e.toDisplayString(l.kind === "group" ? "群" : l.kind === "guild" ? "频道" : "单聊") + " · " + e.toDisplayString(l.hits), 1)
@@ -823,11 +834,11 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
                 e.createElementVNode("button", {
                   class: "button ghost",
                   disabled: f.value === a.value.instanceId,
-                  onClick: t[43] || (t[43] = (l) => G(a.value))
+                  onClick: t[43] || (t[43] = (l) => W(a.value))
                 }, "保存这台", 8, ["disabled"]),
                 e.createElementVNode("button", {
                   class: "button ghost",
-                  onClick: t[44] || (t[44] = (l) => Ee(g.value))
+                  onClick: t[44] || (t[44] = (l) => ge(g.value))
                 }, "移除这台")
               ])
             ])
@@ -960,7 +971,7 @@ OutOfMemory`, g.value = o.value.servers.length - 1, u.value = "wire", d.MessageP
                 e.createElementVNode("button", {
                   class: "button primary",
                   disabled: f.value === a.value.instanceId,
-                  onClick: t[56] || (t[56] = (l) => G(a.value))
+                  onClick: t[56] || (t[56] = (l) => W(a.value))
                 }, "保存这台", 8, ["disabled"])
               ])
             ])
@@ -1065,7 +1076,7 @@ OutOfMemory`
                 e.createElementVNode("button", {
                   class: "button primary",
                   disabled: f.value === a.value.instanceId,
-                  onClick: t[63] || (t[63] = (l) => G(a.value))
+                  onClick: t[63] || (t[63] = (l) => W(a.value))
                 }, "保存这台", 8, ["disabled"])
               ])
             ])
@@ -1087,7 +1098,7 @@ OutOfMemory`
           e.createElementVNode("button", {
             class: "button primary",
             disabled: y.value,
-            onClick: t[64] || (t[64] = (l) => W(!0))
+            onClick: t[64] || (t[64] = (l) => X(!0))
           }, e.toDisplayString(y.value ? "保存中…" : "保存并连接"), 9, ["disabled"])
         ]),
         e.createElementVNode("div", { class: "content-card inner" }, [
@@ -1185,7 +1196,7 @@ OutOfMemory`
             ]),
             e.createElementVNode("button", {
               class: "button ghost",
-              onClick: ke
+              onClick: fe
             }, "＋ 新增")
           ]),
           e.createElementVNode("div", { class: "custom-list" }, [
@@ -1207,7 +1218,7 @@ OutOfMemory`
               ]),
               e.createElementVNode("button", {
                 class: "danger-button",
-                onClick: (p) => ye(r)
+                onClick: (p) => we(r)
               }, "删除", 8, ["onClick"])
             ]))), 128)),
             o.value.qq.customCommands.length ? e.createCommentVNode("", !0) : (e.openBlock(), e.createElementBlock("div", {
@@ -1221,12 +1232,12 @@ OutOfMemory`
           e.createElementVNode("div", null, [
             e.createElementVNode("button", {
               class: "button ghost",
-              onClick: t[73] || (t[73] = (l) => W(!1))
+              onClick: t[73] || (t[73] = (l) => X(!1))
             }, "仅保存"),
             e.createElementVNode("button", {
               class: "button primary",
               disabled: y.value,
-              onClick: t[74] || (t[74] = (l) => W(!0))
+              onClick: t[74] || (t[74] = (l) => X(!0))
             }, "保存并重连", 8, ["disabled"])
           ])
         ])
@@ -1242,15 +1253,18 @@ OutOfMemory`
           ]),
           e.createElementVNode("button", {
             class: "button ghost",
-            onClick: J
+            onClick: G
           }, "刷新")
         ]),
         e.createElementVNode("div", { class: "code-grid" }, [
-          (e.openBlock(!0), e.createElementBlock(e.Fragment, null, e.renderList(D.value, (l) => (e.openBlock(), e.createElementBlock("article", {
+          (e.openBlock(!0), e.createElementBlock(e.Fragment, null, e.renderList(q.value, (l) => (e.openBlock(), e.createElementBlock("article", {
             key: l.openId,
             class: "code-card design-card"
           }, [
-            e.createElementVNode("div", { class: "code-icon" }, "#"),
+            e.createElementVNode("div", {
+              class: "code-icon head",
+              style: e.normalizeStyle(Ee(l.openId))
+            }, e.toDisplayString($.value[l.openId] ? "" : (l.mc || "?").slice(0, 1).toUpperCase()), 5),
             e.createElementVNode("div", null, [
               e.createElementVNode("div", { class: "code-name" }, [
                 e.createElementVNode("strong", null, e.toDisplayString(l.mc || "未绑定"), 1),
@@ -1262,11 +1276,11 @@ OutOfMemory`
             e.createElementVNode("div", { class: "code-actions" }, [
               e.createElementVNode("button", {
                 class: "danger-button",
-                onClick: (r) => be(l.openId)
+                onClick: (r) => ye(l.openId)
               }, "解除", 8, ["onClick"])
             ])
           ]))), 128)),
-          D.value.length ? e.createCommentVNode("", !0) : (e.openBlock(), e.createElementBlock("div", {
+          q.value.length ? e.createCommentVNode("", !0) : (e.openBlock(), e.createElementBlock("div", {
             key: 0,
             class: "empty large"
           }, [
@@ -1287,7 +1301,7 @@ OutOfMemory`
           ]),
           e.createElementVNode("button", {
             class: "button ghost",
-            onClick: re
+            onClick: de
           }, "重新读配置")
         ]),
         e.createElementVNode("div", { class: "guide-grid" }, [
@@ -1326,33 +1340,33 @@ OutOfMemory`
       ]))
     ]));
   }
-}), Be = (N, x) => {
+}), Te = (N, x) => {
   const k = N.__vccOpts || N;
   for (const [y, f] of x)
     k[y] = f;
   return k;
-}, Me = /* @__PURE__ */ Be(Se, [["__scopeId", "data-v-e13089ae"]]), Te = {
+}, Ie = /* @__PURE__ */ Te(Me, [["__scopeId", "data-v-d387b621"]]), Ue = {
   name: "mslx-plugin-kajiuli-qqbot",
-  version: "1.7.2",
+  version: "1.7.3",
   routes: [
     {
       path: "/plugin-qq-bot",
       name: "PluginQqBot",
       component: "HOST_LAYOUT",
-      meta: { title: "QQ 机器人", icon: "chat", roleCode: ["admin", "user"], hidden: !0 },
+      meta: { title: "QQ Bot", icon: "chat", roleCode: ["admin", "user"], hidden: !0 },
       children: [
         {
           // 真正渲染的页面。菜单插件（mslx-plugin-kajiulimenu）只会收「有 meta.title 的叶子页」，
           // 而且是跳过 HOST_LAYOUT 外壳往 children 里找，所以标题必须写在这一层。
           path: "",
           name: "PluginQqBotPage",
-          component: Me,
-          meta: { title: "QQ 机器人", icon: "chat", roleCode: ["admin", "user"], hidden: !0 }
+          component: Ie,
+          meta: { title: "QQ Bot", icon: "chat", roleCode: ["admin", "user"], hidden: !0 }
         }
       ]
     }
   ]
 };
 export {
-  Te as pluginConfig
+  Ue as pluginConfig
 };

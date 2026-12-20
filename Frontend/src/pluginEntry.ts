@@ -7,14 +7,14 @@ import './style.css';
 // 并且 hidden=true，免得宿主侧边栏再单独占一行。
 export const pluginConfig = {
     name: 'mslx-plugin-kajiuli-qqbot',
-    version: '1.7.2',
+    version: '1.7.3',
 
     routes: [
         {
             path: '/plugin-qq-bot',
             name: 'PluginQqBot',
             component: 'HOST_LAYOUT',
-            meta: { title: 'QQ 机器人', icon: 'chat', roleCode: ['admin', 'user'], hidden: true },
+            meta: { title: 'QQ Bot', icon: 'chat', roleCode: ['admin', 'user'], hidden: true },
             children: [
                 {
                     // 真正渲染的页面。菜单插件（mslx-plugin-kajiulimenu）只会收「有 meta.title 的叶子页」，
@@ -22,7 +22,7 @@ export const pluginConfig = {
                     path: '',
                     name: 'PluginQqBotPage',
                     component: QqPage,
-                    meta: { title: 'QQ 机器人', icon: 'chat', roleCode: ['admin', 'user'], hidden: true },
+                    meta: { title: 'QQ Bot', icon: 'chat', roleCode: ['admin', 'user'], hidden: true },
                 },
             ],
         },

@@ -298,6 +298,31 @@ public class QqController : ControllerBase
         }
     }
 
+    /// <summary>绑定列表里的玩家头像：name 或 uuid 二选一，返回皮肤地址（前端裁成头）</summary>
+    [HttpGet("avatar")]
+    public async Task<IActionResult> Avatar([FromQuery] string? name, [FromQuery] string? uuid)
+    {
+        var rt = Rt;
+        if (rt == null) return Fail("插件还没加载完");
+        var auth = rt.Settings.Current.Qq.Auth.ApiRoot ?? "";
+        var id = (uuid ?? "").Trim().Replace("-", "");
+
+        if (id.Length == 0 && !string.IsNullOrWhiteSpace(name))
+        {
+            var bound = rt.Bindings.ByMc(name!);
+            id = (bound?.McUuid ?? "").Trim().Replace("-", "");
+            if (id.Length == 0)
+            {
+                var r = await ProfileApi.LookupAsync(auth, name!, m => rt.Log("debug", m));
+                if (r.missing) return Json(new { exists = false, skin = "", uuid = "" });
+                id = (r.id ?? "").Replace("-", "");
+            }
+        }
+
+        var skin = await ProfileApi.SkinUrlAsync(auth, id, m => rt.Log("debug", m));
+        return Json(new { exists = !string.IsNullOrWhiteSpace(id), skin, uuid = id });
+    }
+
     // ---------- 管理动作（白名单套命令，面板按钮用） ----------
 
     public class ActionRequest

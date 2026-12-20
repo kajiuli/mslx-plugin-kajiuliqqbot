@@ -558,58 +558,12 @@ public class Commands
     }
 
     /// <summary>绑定前先确认这个名字在通行证里注册过；没配通行证地址就直接放行</summary>
-    /// <summary>
-    /// 用通行证（authlib-injector / bless skin）查这个名字注册过没。
-    /// 注意：ApiRoot 是完整根地址（形如 https://auth.mc-user.com:233/&lt;站点ID&gt;），
-    /// 只能往后拼路径，不能截掉最后那段 ID，否则它就不是任何服务器的通行证了。
-    /// </summary>
+    /// <summary>用通行证查这个名字注册过没（具体接口调用在 ProfileApi 里）</summary>
     public async Task<(bool missing, string id)> LookupProfileAsync(string mc)
     {
         var auth = _rt.Settings.Current.Qq.Auth;
         if (string.IsNullOrWhiteSpace(auth.ApiRoot)) return (false, "");
-        var root = auth.ApiRoot.Trim().TrimEnd('/');
-
-        using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(8) };
-        http.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", "MSLX-KajiuliQqBot/1.7");
-
-        // 标准 Yggdrasil 写法：POST {root}/api/profiles/minecraft，body 是名字数组
-        try
-        {
-            var body = new StringContent(
-                Newtonsoft.Json.JsonConvert.SerializeObject(new[] { mc }),
-                System.Text.Encoding.UTF8, "application/json");
-            using var res = await http.PostAsync($"{root}/api/profiles/minecraft", body);
-            if (res.StatusCode == System.Net.HttpStatusCode.NoContent) return (true, "");
-            if (res.IsSuccessStatusCode)
-            {
-                var arr = JToken.Parse(await res.Content.ReadAsStringAsync()) as JArray;
-                if (arr == null || arr.Count == 0) return (true, "");
-                var id0 = arr[0]?["id"]?.Value<string>() ?? "";
-                return (false, id0);
-            }
-            _rt.Log("warn", $"通行证 POST 查询返回 {(int)res.StatusCode}，改用 GET 再试一次");
-        }
-        catch (Exception ex)
-        {
-            _rt.Log("warn", $"通行证 POST 查询失败：{ex.Message}");
-        }
-
-        // 有些实现只支持 GET {root}/api/profiles/minecraft/<name>
-        try
-        {
-            using var res = await http.GetAsync($"{root}/api/profiles/minecraft/{Uri.EscapeDataString(mc)}");
-            if (res.StatusCode == System.Net.HttpStatusCode.NoContent) return (true, "");
-            if (!res.IsSuccessStatusCode) return (false, "");
-            var json = JToken.Parse(await res.Content.ReadAsStringAsync());
-            if (json is JArray arr && arr.Count == 0) return (true, "");
-            var id = json is JArray a ? a[0]?["id"]?.Value<string>() ?? "" : json["id"]?.Value<string>() ?? "";
-            return (false, id);
-        }
-        catch (Exception ex)
-        {
-            _rt.Log("warn", $"通行证 GET 查询失败：{ex.Message}");
-            return (false, "");
-        }
+        return await ProfileApi.LookupAsync(auth.ApiRoot, mc, m => _rt.Log("warn", m));
     }
 }
 
