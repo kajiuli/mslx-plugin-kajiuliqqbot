@@ -16,12 +16,16 @@ public class MSLXPluginEntry : IPlugin
     public BotRuntime? Runtime { get; private set; }
     private ServerHub? _hub;
     private MessageRouter? _router;
+    private Scheduler? _scheduler;
+
+    /// <summary>给控制器用：执行管理动作、查在线玩家</summary>
+    public ServerHub? Hub => _hub;
     private IServiceProvider? _sp;
 
     public string Id => "mslx-plugin-kajiuli-qqbot";
     public string Name => "Kajiuli QQ 机器人";
     public string Description => "把 QQ 官方机器人和 MSLX 的服务器接起来：群里 @ 它就能查状态、开服停服重启、执行命令、聊天互通，开服/停服/崩溃/玩家进出直接播报到群或频道。走 WebSocket 长连接，不需要公网 IP。";
-    public string Version => "1.6.3";
+    public string Version => "1.7.0";
     public string Icon => "icon.png";
     public string MinSDKVersion => "1.8.0";
     public string Developer => "kajiuli";
@@ -77,6 +81,8 @@ public class MSLXPluginEntry : IPlugin
         Runtime.InitGateway((t, d) => _router.OnDispatchAsync(t, d));
         _hub.Attach();
         _hub.StartPolling();
+        _scheduler ??= new Scheduler(Runtime, _hub);
+        _scheduler.Start();
 
         var cfg = Runtime.Settings.Current;
         Runtime.Log("info", $"实例服务已接上，已配置实例 {cfg.Servers.Count} 个，事件位 {cfg.Qq.Intents}");
@@ -122,6 +128,7 @@ public class MSLXPluginEntry : IPlugin
     {
         try
         {
+            _scheduler?.Stop();
             _hub?.StopPolling();
             Runtime?.Gateway?.StopAsync().Wait(3000);
             Runtime?.Log("info", "Kajiuli QQ 机器人插件已卸载");

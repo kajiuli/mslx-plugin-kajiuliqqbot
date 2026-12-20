@@ -21,6 +21,10 @@ public static class CmdText
         "说话 <服名> <内容> — 往游戏里说话",
         "执行 <服名> <原版命令> — 跨服执行命令",
         "开服 / 停服 / 重启 <服名>",
+        "白名单 列表 / 白名单 加 <玩家> / 白名单 删 <玩家>",
+        "踢 <玩家> [理由] / 封 <玩家> [理由] / 解封 <玩家>",
+        "tps <服名> — 看服务器卡不卡",
+        "播报 <内容> — 发一条播报到这个群的群公告",
         "—— 游戏命令 ——",
         "在群里 @我 直接发 /time set day 这类英文命令，就作用这台服。",
         "命令末尾加 x5 就连着执行 5 次，例如 /summon zombie ~ ~ ~ x5"
@@ -80,7 +84,8 @@ public class Commands
         "restart", "重启",
         "start", "开服",
         "绑定群", "绑定频道", "bindgroup", "bindchannel",
-        "sync", "同步码"
+        "sync", "同步码",
+        "白名单", "whitelist", "踢", "kick", "封", "ban", "解封", "pardon", "tps", "播报"
     };
 
     public static readonly HashSet<string> McCommands = new(StringComparer.OrdinalIgnoreCase)
@@ -229,6 +234,97 @@ public class Commands
                 if (!_hub.IsRunning(s.InstanceId)) { await _reply(ctx, CmdText.NotOnline(NameOf(s))); return true; }
                 var players = _hub.OnlinePlayers(s.InstanceId);
                 await _reply(ctx, $"{NameOf(s)} 在线 {players.Count} 人\n{(players.Count == 0 ? CmdText.Empty : string.Join("、", players))}");
+                return true;
+            }
+
+            case "白名单":
+            case "whitelist":
+            {
+                if (!IsOwner(ctx)) { await _reply(ctx, CmdText.NotOwner); return true; }
+                var found = FindServer("", BoundOf(ctx));
+                if (found.error != "") { await _reply(ctx, found.error == "empty" ? CmdText.NoServer : CmdText.NotBoundHere(ctx.Where)); return true; }
+                var s = found.srv!;
+                if (!_hub.IsRunning(s.InstanceId)) { await _reply(ctx, CmdText.NotOnline(NameOf(s))); return true; }
+
+                var m = Regex.Match(argLine ?? "", @"^(?:(加|添加|增加|add|删|删除|移除|remove|列表|list)\s*)?([\s\S]*)$", RegexOptions.IgnoreCase);
+                var op = (m.Groups[1].Value ?? "").ToLowerInvariant();
+                var who = (m.Groups[2].Value ?? "").Trim();
+                string action;
+                if (op is "" or "列表" or "list") action = "whitelist_list";
+                else if (op is "加" or "添加" or "增加" or "add") action = "whitelist_add";
+                else action = "whitelist_remove";
+
+                if (action != "whitelist_list" && !Regex.IsMatch(who, "^[A-Za-z0-9_]{1,16}$"))
+                {
+                    await _reply(ctx, "要带玩家名，例如「白名单 加 Steve」。");
+                    return true;
+                }
+                string cmd;
+                try { cmd = AdminActions.Build(action, who, "", ""); }
+                catch (ArgumentException ex) { await _reply(ctx, ex.Message); return true; }
+                var r = await _hub.SendCommandWithOutputAsync(s.InstanceId, cmd, AdminActions.WaitMs(action));
+                var tail = string.IsNullOrWhiteSpace(r.output) ? "（没有回显，去面板看日志）" : r.output;
+                await _reply(ctx, $"**{NameOf(s)}** · 白名单\n{tail}");
+                return true;
+            }
+
+            case "踢":
+            case "kick":
+            case "封":
+            case "ban":
+            case "解封":
+            case "pardon":
+            {
+                if (!IsOwner(ctx)) { await _reply(ctx, CmdText.NotOwner); return true; }
+                var found = FindServer("", BoundOf(ctx));
+                if (found.error != "") { await _reply(ctx, found.error == "empty" ? CmdText.NoServer : CmdText.NotBoundHere(ctx.Where)); return true; }
+                var s = found.srv!;
+                if (!_hub.IsRunning(s.InstanceId)) { await _reply(ctx, CmdText.NotOnline(NameOf(s))); return true; }
+
+                var action = name switch
+                {
+                    "踢" or "kick" => "kick",
+                    "封" or "ban" => "ban",
+                    _ => "pardon"
+                };
+                var seg = (argLine ?? "").Split(' ', 2, StringSplitOptions.RemoveEmptyEntries);
+                var who = seg.Length > 0 ? seg[0] : "";
+                var why = seg.Length > 1 ? seg[1] : "";
+                if (!Regex.IsMatch(who, "^[A-Za-z0-9_]{1,16}$"))
+                {
+                    await _reply(ctx, $"要带玩家名，例如「{parts[0]} Steve 公屏刷屏」。");
+                    return true;
+                }
+                string cmd;
+                try { cmd = AdminActions.Build(action, who, why, ""); }
+                catch (ArgumentException ex) { await _reply(ctx, ex.Message); return true; }
+                var r = await _hub.SendCommandWithOutputAsync(s.InstanceId, cmd, 2500);
+                await _reply(ctx, $"已在 **{NameOf(s)}** 执行：/{cmd}\n{(string.IsNullOrWhiteSpace(r.output) ? "（没有回显）" : r.output)}");
+                return true;
+            }
+
+            case "tps":
+            {
+                var found = FindServer(argLine, BoundOf(ctx));
+                if (found.error == "empty") { await _reply(ctx, CmdText.NoServer); return true; }
+                if (found.error == "needArg") { await _reply(ctx, "要带服名，例如「tps 主服务器」。"); return true; }
+                if (found.error == "notFound") { await _reply(ctx, CmdText.NotFound(found.kw)); return true; }
+                var s = found.srv!;
+                if (!_hub.IsRunning(s.InstanceId)) { await _reply(ctx, CmdText.NotOnline(NameOf(s))); return true; }
+                var r = await _hub.SendCommandWithOutputAsync(s.InstanceId, "forge tps", 3000);
+                await _reply(ctx, $"**{NameOf(s)}** · TPS\n{(string.IsNullOrWhiteSpace(r.output) ? "这台服没有 forge tps 命令，换成 /tps 或看面板日志。" : r.output)}");
+                return true;
+            }
+
+            case "播报":
+            {
+                if (!IsOwner(ctx)) { await _reply(ctx, CmdText.NotOwner); return true; }
+                var found = FindServer("", BoundOf(ctx));
+                if (found.error != "") { await _reply(ctx, found.error == "empty" ? CmdText.NoServer : CmdText.NotBoundHere(ctx.Where)); return true; }
+                var text2 = (argLine ?? "").Trim();
+                if (text2.Length == 0) { await _reply(ctx, "要带内容，例如「播报 今晚八点维护」。"); return true; }
+                await _rt.NotifyAsync(found.srv!, text2.Length > 300 ? text2[..300] : text2);
+                await _reply(ctx, $"已播报到「{NameOf(found.srv!)}」的群/频道。");
                 return true;
             }
 

@@ -33,6 +33,28 @@ public class ServerSection
     public int OfflineMinutes { get; set; } = 10;
     public int RestartWindow { get; set; } = 300;
     public ServerEvents Events { get; set; } = new();
+    /// <summary>定时播报：每隔 Minutes 分钟往这个群/频道发一条 Text</summary>
+    public BroadcastSection Broadcast { get; set; } = new();
+    /// <summary>日志关键词告警：日志里出现这些词就播报</summary>
+    public AlertSection Alert { get; set; } = new();
+}
+
+public class BroadcastSection
+{
+    public bool Enabled { get; set; }
+    /// <summary>间隔分钟，最小 1</summary>
+    public int Minutes { get; set; } = 30;
+    /// <summary>播报内容，可用 {服名} {在线} {玩家} {时间}</summary>
+    public string Text { get; set; } = "服务器 {服名} 正在运行，当前在线 {在线} 人：{玩家}";
+}
+
+public class AlertSection
+{
+    public bool Enabled { get; set; }
+    /// <summary>命中任意一个词就播报（忽略大小写）</summary>
+    public List<string> Keywords { get; set; } = new() { "Exception", "crash", "OutOfMemory", "Cannot keep up" };
+    /// <summary>同一个关键词多少分钟内只播一次</summary>
+    public int CooldownMinutes { get; set; } = 10;
 }
 
 public class ServerEvents
